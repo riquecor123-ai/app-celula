@@ -93,18 +93,24 @@ export function formatActivityForShare(activity: Activity, categoryName: string)
 }
 
 export function formatReflectionForShare(reflection: BiblicalReflection): string {
-  return [
-    `*${reflection.title}* (${reflection.theme})`,
-    `${reflection.reference}`,
-    `"${reflection.verseText}"`,
-    '',
-    ...reflection.message,
-    '',
-    `*Aplicação prática:* ${reflection.practicalApplication}`,
-    `*Oração:* ${reflection.shortPrayer}`,
-    '',
-    '— Acervo do Líder de Célula',
-  ].join('\n');
+  const lines: string[] = [
+    `*${reflection.title}*`,
+    `Referência bíblica: ${reflection.reference}`,
+  ];
+
+  if (reflection.verseText && reflection.verseText.trim().length > 0) {
+    lines.push(`"${reflection.verseText.trim()}"`);
+  }
+
+  lines.push('', ...reflection.message, '', `*Aplicação prática:* ${reflection.practicalApplication}`);
+
+  if (reflection.reflectionQuestion && reflection.reflectionQuestion.trim().length > 0) {
+    lines.push(`*Pergunta para reflexão:* ${reflection.reflectionQuestion.trim()}`);
+  }
+
+  lines.push(`*Oração final:* ${reflection.shortPrayer}`);
+
+  return lines.join('\n');
 }
 
 export function formatWhatsAppForShare(msg: WhatsAppMessage): string {

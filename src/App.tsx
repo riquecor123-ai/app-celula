@@ -5,15 +5,16 @@ import type {
   Category,
   FavoriteKind,
   FavoriteRecord,
-  PlannerWeekEntry,
+  PlannerPlan,
   StoreProduct,
+  WhatsAppInviteDraft,
 } from './types/acervo';
-import { getCategoryById } from './data';
+import { getCategoryById, getWhatsAppMessageForSpecial } from './data';
 import {
   isItemFavorited,
   loadFavorites,
-  loadPlannerWeeks,
-  savePlannerWeek,
+  loadPlannerPlan,
+  savePlannerPlan,
   toggleFavoriteRecord,
 } from './services/storage';
 import { getCurrentPlanContext } from './services/accessControl';
@@ -29,11 +30,33 @@ import { WhatsAppBonusView } from './views/WhatsAppBonusView';
 import { FavoritesView } from './views/FavoritesView';
 import { StoreView } from './views/StoreView';
 
+type ActivityReturnTarget = 'home' | 'category' | 'favorites' | 'planner';
+
 type ScreenState =
   | { view: 'home' }
   | { view: 'category'; category: Category }
-  | { view: 'activity'; activity: Activity; returnTo: 'home' | 'category' | 'favorites' }
-  | { view: 'bonus'; bonusId: BonusMetadata['id'] }
+  | {
+      view: 'activity';
+      activity: Activity;
+      returnTo: ActivityReturnTarget;
+      plannerWeekNumber?: number | null;
+    }
+  | {
+      view: 'bonus';
+      bonusId: BonusMetadata['id'];
+      plannerWeekNumber?: number | null;
+      inviteDraft?: WhatsAppInviteDraft | null;
+      reflectionId?: string | null;
+      reflectionSearch?: string;
+      reflectionContext?: string;
+      returnToPlannerWeek?: number | null;
+      returnToFavorites?: boolean;
+      returnToActivity?: {
+        activity: Activity;
+        returnTo: ActivityReturnTarget;
+        plannerWeekNumber?: number | null;
+      } | null;
+    }
   | { view: 'favorites' }
   | { view: 'store' };
 
@@ -41,7 +64,7 @@ export default function App() {
   const [planContext] = useState(() => getCurrentPlanContext());
   const [screen, setScreen] = useState<ScreenState>({ view: 'home' });
   const [favorites, setFavorites] = useState<FavoriteRecord[]>(() => loadFavorites());
-  const [plannerWeeks, setPlannerWeeks] = useState<PlannerWeekEntry[]>(() => loadPlannerWeeks());
+  const [plannerPlan, setPlannerPlan] = useState<PlannerPlan>(() => loadPlannerPlan());
   const [selectedProduct, setSelectedProduct] = useState<StoreProduct | null>(null);
 
   useEffect(() => {
@@ -65,19 +88,32 @@ export default function App() {
     setFavorites((prev) => toggleFavoriteRecord(prev, id, kind));
   };
 
-  const handleSavePlannerWeek = (entry: PlannerWeekEntry) => {
-    const updated = savePlannerWeek(entry);
-    setPlannerWeeks(updated);
+  const handleUpdatePlannerPlan = (next: PlannerPlan) => {
+    const saved = savePlannerPlan(next);
+    setPlannerPlan(saved);
   };
 
   const handleOpenActivity = (
     activity: Activity,
-    returnTo: 'home' | 'category' | 'favorites'
+    returnTo: ActivityReturnTarget,
+    plannerWeekNumber?: number | null
   ) => {
-    setScreen({ view: 'activity', activity, returnTo });
+    setScreen({ view: 'activity', activity, returnTo, plannerWeekNumber });
   };
 
-  const handleBackFromActivity = (activity: Activity, returnTo: 'home' | 'category' | 'favorites') => {
+  const handleBackFromActivity = (
+    activity: Activity,
+    returnTo: ActivityReturnTarget,
+    plannerWeekNumber?: number | null
+  ) => {
+    if (returnTo === 'planner') {
+      setScreen({
+        view: 'bonus',
+        bonusId: 'planejador-anual',
+        plannerWeekNumber: plannerWeekNumber ?? null,
+      });
+      return;
+    }
     if (returnTo === 'favorites') {
       setScreen({ view: 'favorites' });
       return;
@@ -179,16 +215,76 @@ export default function App() {
           <ActivityDetailView
             activity={screen.activity}
             isFavorited={isItemFavorited(favorites, screen.activity.id, 'activity')}
-            onBack={() => handleBackFromActivity(screen.activity, screen.returnTo)}
+            planContext={planContext}
+            onBack={() =>
+              handleBackFromActivity(
+                screen.activity,
+                screen.returnTo,
+                screen.plannerWeekNumber
+              )
+            }
             onToggleFavorite={() => handleToggleFavorite(screen.activity.id, 'activity')}
             onSelectProduct={(product) => setSelectedProduct(product)}
+            onPrepareSpecialInvite={(specialActivity) => {
+              const matched = getWhatsAppMessageForSpecial(specialActivity.id);
+              setScreen({
+                view: 'bonus',
+                bonusId: 'mensagens-whatsapp',
+                inviteDraft: {
+                  cellName: plannerPlan.config.cellName || undefined,
+                  time: plannerPlan.config.defaultTime || undefined,
+                  location: plannerPlan.config.defaultLocation || undefined,
+                  eventName: specialActivity.title,
+                  theme: specialActivity.title,
+                  reference: specialActivity.biblicalConnection.reference,
+                  initialMessageId: matched?.id ?? 'wpp-088',
+                  actionLabel: specialActivity.title,
+                },
+                returnToActivity: {
+                  activity: screen.activity,
+                  returnTo: screen.returnTo,
+                  plannerWeekNumber: screen.plannerWeekNumber,
+                },
+              });
+            }}
           />
         )}
 
         {screen.view === 'bonus' && screen.bonusId === 'planejador-anual' && (
           <PlannerBonusView
-            weeks={plannerWeeks}
-            onSaveWeek={handleSavePlannerWeek}
+            key={`planner-${screen.plannerWeekNumber ?? 'main'}`}
+            plan={plannerPlan}
+            initialWeekNumber={screen.plannerWeekNumber ?? null}
+            onUpdatePlan={handleUpdatePlannerPlan}
+            onOpenActivity={(activity, fromWeekNumber) =>
+              handleOpenActivity(activity, 'planner', fromWeekNumber ?? null)
+            }
+            onPrepareInvite={(draft, fromWeekNumber) =>
+              setScreen({
+                view: 'bonus',
+                bonusId: 'mensagens-whatsapp',
+                inviteDraft: draft,
+                returnToPlannerWeek: fromWeekNumber,
+              })
+            }
+            onFindReflection={(query, contextLabel, fromWeekNumber) =>
+              setScreen({
+                view: 'bonus',
+                bonusId: 'reflexoes-5-min',
+                reflectionSearch: query,
+                reflectionContext: contextLabel,
+                returnToPlannerWeek: fromWeekNumber,
+              })
+            }
+            onOpenReflection={(reflectionId, fromWeekNumber) =>
+              setScreen({
+                view: 'bonus',
+                bonusId: 'reflexoes-5-min',
+                reflectionId,
+                returnToPlannerWeek: fromWeekNumber,
+              })
+            }
+            onSelectProduct={(product) => setSelectedProduct(product)}
             onBack={() => setScreen({ view: 'home' })}
           />
         )}
@@ -196,8 +292,30 @@ export default function App() {
         {screen.view === 'bonus' && screen.bonusId === 'reflexoes-5-min' && (
           <ReflectionsBonusView
             favorites={favorites}
+            planContext={planContext}
             onToggleFavorite={(id) => handleToggleFavorite(id, 'reflection')}
-            onBack={() => setScreen({ view: 'home' })}
+            onSelectProduct={(product) => setSelectedProduct(product)}
+            initialSearch={screen.reflectionSearch ?? ''}
+            initialReflectionId={screen.reflectionId ?? null}
+            contextLabel={screen.reflectionContext}
+            backLabel={
+              screen.returnToPlannerWeek
+                ? `Voltar à Semana ${String(screen.returnToPlannerWeek).padStart(2, '0')}`
+                : screen.returnToFavorites
+                ? 'Voltar aos favoritos'
+                : 'Voltar ao início'
+            }
+            onBack={() =>
+              screen.returnToPlannerWeek
+                ? setScreen({
+                    view: 'bonus',
+                    bonusId: 'planejador-anual',
+                    plannerWeekNumber: screen.returnToPlannerWeek,
+                  })
+                : screen.returnToFavorites
+                ? setScreen({ view: 'favorites' })
+                : setScreen({ view: 'home' })
+            }
           />
         )}
 
@@ -205,7 +323,36 @@ export default function App() {
           <WhatsAppBonusView
             favorites={favorites}
             onToggleFavorite={(id) => handleToggleFavorite(id, 'whatsapp')}
-            onBack={() => setScreen({ view: 'home' })}
+            onOpenStoreTab={() => setScreen({ view: 'store' })}
+            onOpenPlanner={() => setScreen({ view: 'bonus', bonusId: 'planejador-anual' })}
+            inviteDraft={screen.inviteDraft ?? null}
+            backLabel={
+              screen.returnToPlannerWeek
+                ? `Voltar à Semana ${String(screen.returnToPlannerWeek).padStart(2, '0')}`
+                : screen.returnToActivity
+                ? 'Voltar ao encontro especial'
+                : screen.returnToFavorites
+                ? 'Voltar aos favoritos'
+                : 'Voltar ao início'
+            }
+            onBack={() =>
+              screen.returnToPlannerWeek
+                ? setScreen({
+                    view: 'bonus',
+                    bonusId: 'planejador-anual',
+                    plannerWeekNumber: screen.returnToPlannerWeek,
+                  })
+                : screen.returnToActivity
+                ? setScreen({
+                    view: 'activity',
+                    activity: screen.returnToActivity.activity,
+                    returnTo: screen.returnToActivity.returnTo,
+                    plannerWeekNumber: screen.returnToActivity.plannerWeekNumber,
+                  })
+                : screen.returnToFavorites
+                ? setScreen({ view: 'favorites' })
+                : setScreen({ view: 'home' })
+            }
           />
         )}
 
@@ -213,14 +360,37 @@ export default function App() {
           <FavoritesView
             favorites={favorites}
             onSelectActivity={(activity) => handleOpenActivity(activity, 'favorites')}
-            onSelectBonus={(bonusId) => setScreen({ view: 'bonus', bonusId })}
+            onOpenReflection={(reflectionId) =>
+              setScreen({
+                view: 'bonus',
+                bonusId: 'reflexoes-5-min',
+                reflectionId,
+                returnToFavorites: true,
+              })
+            }
+            onOpenWhatsAppMessage={(messageId) =>
+              setScreen({
+                view: 'bonus',
+                bonusId: 'mensagens-whatsapp',
+                inviteDraft: {
+                  cellName: plannerPlan.config.cellName || undefined,
+                  time: plannerPlan.config.defaultTime || undefined,
+                  location: plannerPlan.config.defaultLocation || undefined,
+                  initialMessageId: messageId,
+                },
+                returnToFavorites: true,
+              })
+            }
             onRemoveFavorite={(id, kind) => handleToggleFavorite(id, kind)}
             onExploreHome={() => setScreen({ view: 'home' })}
           />
         )}
 
         {screen.view === 'store' && (
-          <StoreView onSelectProduct={(product) => setSelectedProduct(product)} />
+          <StoreView
+            planContext={planContext}
+            onSelectProduct={(product) => setSelectedProduct(product)}
+          />
         )}
       </main>
 
@@ -244,6 +414,7 @@ export default function App() {
       {/* Store Product Showcase Modal */}
       <ProductModal
         product={selectedProduct}
+        planContext={planContext}
         onClose={() => setSelectedProduct(null)}
       />
     </div>

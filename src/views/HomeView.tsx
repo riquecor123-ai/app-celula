@@ -123,7 +123,7 @@ export function HomeView({
               {/* Copy + Search */}
               <div className="p-5 sm:p-7 md:col-span-7 md:order-1 flex flex-col justify-center">
                 <p className="text-xs font-medium text-[#F5E7CB] tracking-wide mb-2">
-                  +365 Atividades e Roteiros para Células · Plano Completo
+                  +365 Atividades e Roteiros para Células · Plano Premium
                 </p>
                 <h1 className="font-display text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold text-white leading-tight [text-wrap:balance]">
                   Sua próxima célula começa aqui.
@@ -353,7 +353,7 @@ export function HomeView({
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="mb-5 sm:mb-6">
             <p className="text-xs font-medium text-[#C6A36A] mb-1">
-              Liberados no seu Plano Completo
+              Liberados no seu Plano Premium
             </p>
             <h2 className="font-display text-xl sm:text-2xl font-bold text-white tracking-tight">
               Ferramentas do Líder
@@ -401,7 +401,11 @@ export function HomeView({
                     onClick={() => onSelectBonus(bonus.id)}
                     className="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-[#287A50] hover:bg-[#216642] text-white font-display font-semibold text-sm flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
                   >
-                    <span>Abrir ferramenta</span>
+                    <span>
+                      {bonus.id === 'planejador-anual'
+                        ? 'Abrir meu planejador'
+                        : 'Abrir ferramenta'}
+                    </span>
                     <ArrowRight className="w-4 h-4 shrink-0" />
                   </button>
                 </div>
@@ -423,8 +427,8 @@ export function HomeView({
                 Loja do Líder
               </h2>
               <p className="text-sm text-[#17251E]/80 mt-1 max-w-2xl">
-                Materiais adicionais para aprofundar pregações, encontros temáticos, oração e
-                formação de novos líderes.
+                Conheça materiais adicionais para aprofundar suas ministrações, organizar o
+                crescimento da sua célula e fortalecer sua caminhada espiritual.
               </p>
             </div>
             <button
@@ -437,7 +441,7 @@ export function HomeView({
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {featuredProducts.map((product) => (
               <div
                 key={product.id}

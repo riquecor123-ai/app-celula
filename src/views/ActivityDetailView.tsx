@@ -7,38 +7,39 @@ import {
   Copy,
   Heart,
   Lightbulb,
-  Lock,
-  Share2,
+  MessageCircle,
   Users,
 } from 'lucide-react';
-import type { Activity, StoreProduct } from '../types/acervo';
-import { getCategoryById, getStoreProductById } from '../data';
+import type { Activity, StoreProduct, UserPlanContext } from '../types/acervo';
+import { getCategoryById } from '../data';
 import {
   copyTextToClipboard,
   formatActivityForShare,
-  shareContent,
 } from '../services/share';
-import { ProductCover } from '../components/ProductCover';
+import { RecommendedProductCard } from '../components/RecommendedProductCard';
 import { SafeImage } from '../components/SafeImage';
 
 interface ActivityDetailViewProps {
   activity: Activity;
   isFavorited: boolean;
+  planContext: UserPlanContext;
   onBack: () => void;
   onToggleFavorite: () => void;
   onSelectProduct: (product: StoreProduct) => void;
+  onPrepareSpecialInvite?: (activity: Activity) => void;
 }
 
 export function ActivityDetailView({
   activity,
   isFavorited,
+  planContext,
   onBack,
   onToggleFavorite,
   onSelectProduct,
+  onPrepareSpecialInvite,
 }: ActivityDetailViewProps) {
   const [feedback, setFeedback] = useState<string | null>(null);
   const category = getCategoryById(activity.categoryId);
-  const recommendedProduct = getStoreProductById(activity.recommendedProductId);
   const categoryName = category?.name ?? 'Acervo';
 
   const triggerFeedback = (message: string) => {
@@ -52,19 +53,6 @@ export function ActivityDetailView({
     const formatted = formatActivityForShare(activity, categoryName);
     const ok = await copyTextToClipboard(formatted);
     triggerFeedback(ok ? 'Conteúdo copiado para a área de transferência.' : 'Não foi possível copiar.');
-  };
-
-  const handleShare = async () => {
-    const formatted = formatActivityForShare(activity, categoryName);
-    const result = await shareContent({
-      title: activity.title,
-      text: formatted,
-    });
-    if (result === 'copied') {
-      triggerFeedback('Texto formatado copiado! Cole no WhatsApp da sua célula.');
-    } else if (result === 'shared') {
-      triggerFeedback('Compartilhado com sucesso.');
-    }
   };
 
   return (
@@ -108,8 +96,8 @@ export function ActivityDetailView({
 
       {/* Main Content Container */}
       <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-5 space-y-5">
-        {/* Action Bar: Favoritar, Copiar, Compartilhar */}
-        <div className="bg-white rounded-2xl p-2.5 border border-[#17251E]/10 grid grid-cols-3 gap-2">
+        {/* Action Bar: Favoritar, Copiar */}
+        <div className="bg-white rounded-2xl p-2.5 border border-[#17251E]/10 grid grid-cols-2 gap-2">
           <button
             type="button"
             onClick={onToggleFavorite}
@@ -136,16 +124,19 @@ export function ActivityDetailView({
             <Copy className="w-4 h-4 shrink-0 text-[#287A50]" />
             <span>Copiar</span>
           </button>
+        </div>
 
+        {/* Special Meeting WhatsApp Invite Integration (Section 12) */}
+        {activity.categoryId === 'encontros-especiais' && onPrepareSpecialInvite && (
           <button
             type="button"
-            onClick={handleShare}
-            className="min-h-[44px] px-3 py-2 rounded-xl bg-[#287A50] hover:bg-[#216642] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors whitespace-nowrap"
+            onClick={() => onPrepareSpecialInvite(activity)}
+            className="w-full min-h-[48px] px-4 py-3 rounded-2xl bg-[#287A50] hover:bg-[#216642] text-white font-display font-semibold text-sm flex items-center justify-center gap-2 transition-colors"
           >
-            <Share2 className="w-4 h-4 shrink-0" />
-            <span>Compartilhar</span>
+            <MessageCircle className="w-4 h-4 shrink-0" />
+            <span>Preparar convite para WhatsApp</span>
           </button>
-        </div>
+        )}
 
         {feedback && (
           <div
@@ -228,7 +219,7 @@ export function ActivityDetailView({
                       {stage.duration}
                     </span>
                   </div>
-                  <p className="text-sm sm:text-[15px] text-[#17251E]/85 leading-relaxed mt-1.5">
+                  <p className="text-sm sm:text-[15px] text-[#17251E]/85 leading-relaxed mt-1.5 whitespace-pre-line">
                     {stage.instructions}
                   </p>
                 </div>
@@ -343,39 +334,13 @@ export function ActivityDetailView({
             </p>
           </div>
 
-          {/* Single Related Additional Product (only rendered when available) */}
-          {recommendedProduct && (
-            <div className="bg-white rounded-xl p-4 sm:p-5 border border-[#C6A36A]/70 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
-              <ProductCover product={recommendedProduct} compact />
-
-              <div className="flex-1 min-w-0 space-y-2">
-                <div className="flex items-center gap-1.5 text-xs font-semibold text-[#183D30]">
-                  <Lock className="w-3.5 h-3.5 text-[#C6A36A] shrink-0" />
-                  <span>Recurso adicional recomendado para este tema</span>
-                </div>
-                <h3 className="font-display text-base sm:text-lg font-bold text-[#102D23] leading-snug">
-                  {recommendedProduct.title}
-                </h3>
-                <p className="text-sm text-[#17251E]/80 leading-relaxed">
-                  {recommendedProduct.shortBenefit}
-                </p>
-
-                <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                  <span className="font-display text-lg font-extrabold text-[#102D23] tabular-nums">
-                    {recommendedProduct.priceFormatted}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => onSelectProduct(recommendedProduct)}
-                    className="w-full sm:w-auto min-h-[44px] px-5 py-2.5 rounded-xl bg-[#287A50] hover:bg-[#216642] text-white font-display font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
-                  >
-                    <Lock className="w-4 h-4 shrink-0" />
-                    <span>Desbloquear recurso</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          )}
+          {/* Single Related Additional Product (rendered only when central display rule passes) */}
+          <RecommendedProductCard
+            productId={activity.recommendedProductId}
+            contextText={activity.recommendedProductContext}
+            planContext={planContext}
+            onSelectProduct={onSelectProduct}
+          />
         </section>
       </div>
     </div>

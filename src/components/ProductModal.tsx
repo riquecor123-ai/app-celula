@@ -1,16 +1,21 @@
-import { Check, ExternalLink, Lock, X } from 'lucide-react';
-import type { StoreProduct } from '../types/acervo';
-import { isStoreProductCheckoutReady } from '../services/accessControl';
+import { Check, CheckCircle2, ExternalLink, Lock, X } from 'lucide-react';
+import type { StoreProduct, UserPlanContext } from '../types/acervo';
+import {
+  hasStoreProductAccess,
+  isStoreProductCheckoutReady,
+} from '../services/accessControl';
 import { ProductCover } from './ProductCover';
 
 interface ProductModalProps {
   product: StoreProduct | null;
+  planContext: UserPlanContext;
   onClose: () => void;
 }
 
-export function ProductModal({ product, onClose }: ProductModalProps) {
+export function ProductModal({ product, planContext, onClose }: ProductModalProps) {
   if (!product) return null;
 
+  const owned = hasStoreProductAccess(planContext, product);
   const checkoutReady = isStoreProductCheckoutReady(product);
 
   return (
@@ -31,8 +36,17 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
 
         <div className="sticky top-0 z-10 bg-white/95 backdrop-blur-xs px-5 pt-3 pb-3 border-b border-[#17251E]/10 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-xs font-medium text-[#183D30]">
-            <Lock className="w-3.5 h-3.5 text-[#C6A36A]" />
-            <span>Recurso adicional da Loja do Líder</span>
+            {owned ? (
+              <>
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#287A50]" />
+                <span>Recurso disponível na sua conta</span>
+              </>
+            ) : (
+              <>
+                <Lock className="w-3.5 h-3.5 text-[#C6A36A]" />
+                <span>{product.category ?? 'Recurso complementar · Loja do Líder'}</span>
+              </>
+            )}
           </div>
           <button
             type="button"
@@ -82,7 +96,17 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
             </ul>
           </div>
 
-          {checkoutReady ? (
+          {owned ? (
+            <div className="rounded-xl bg-[#DCEFE1] border border-[#287A50]/30 p-4 space-y-1.5">
+              <div className="flex items-center gap-2 text-sm font-display font-bold text-[#102D23]">
+                <CheckCircle2 className="w-4 h-4 text-[#287A50] shrink-0" />
+                <span>Recurso disponível</span>
+              </div>
+              <p className="text-xs sm:text-sm text-[#17251E]/85 leading-relaxed">
+                Este recurso já está liberado na sua conta.
+              </p>
+            </div>
+          ) : checkoutReady ? (
             <a
               href={product.checkoutUrl}
               target="_blank"
@@ -99,9 +123,9 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
                 <span>Disponível em breve na Loja do Líder</span>
               </div>
               <p className="text-xs sm:text-sm text-[#17251E]/85 leading-relaxed">
-                Este material adicional está em fase final de preparação editorial e será liberado
-                para aquisição assim que o link oficial de checkout for ativado. Todo o seu acervo
-                principal e os três bônus permanecem 100% liberados normalmente.
+                Este material adicional está em fase final de preparação editorial e ainda não está
+                liberado para compra. Todo o seu acervo principal e os três bônus do Plano Premium
+                permanecem 100% liberados normalmente.
               </p>
             </div>
           )}

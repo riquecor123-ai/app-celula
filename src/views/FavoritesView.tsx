@@ -14,7 +14,7 @@ import {
   getReflectionById,
   getWhatsAppMessageById,
 } from '../data';
-import type { Activity, BonusMetadata, FavoriteKind, FavoriteRecord } from '../types/acervo';
+import type { Activity, FavoriteKind, FavoriteRecord } from '../types/acervo';
 import {
   copyTextToClipboard,
   formatReflectionForShare,
@@ -24,18 +24,23 @@ import {
 interface FavoritesViewProps {
   favorites: FavoriteRecord[];
   onSelectActivity: (activity: Activity) => void;
-  onSelectBonus: (bonusId: BonusMetadata['id']) => void;
+  onOpenReflection: (reflectionId: string) => void;
+  onOpenWhatsAppMessage: (messageId: string) => void;
   onRemoveFavorite: (id: string, kind: FavoriteKind) => void;
   onExploreHome: () => void;
 }
 
+type FavoritesFilter = 'all' | FavoriteKind;
+
 export function FavoritesView({
   favorites,
   onSelectActivity,
-  onSelectBonus,
+  onOpenReflection,
+  onOpenWhatsAppMessage,
   onRemoveFavorite,
   onExploreHome,
 }: FavoritesViewProps) {
+  const [activeFilter, setActiveFilter] = useState<FavoritesFilter>('all');
   const [toast, setToast] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -44,6 +49,16 @@ export function FavoritesView({
       setToast((curr) => (curr === msg ? null : curr));
     }, 2200);
   };
+
+  const counts = {
+    all: favorites.length,
+    activity: favorites.filter((f) => f.kind === 'activity').length,
+    reflection: favorites.filter((f) => f.kind === 'reflection').length,
+    whatsapp: favorites.filter((f) => f.kind === 'whatsapp').length,
+  };
+
+  const visibleFavorites =
+    activeFilter === 'all' ? favorites : favorites.filter((f) => f.kind === activeFilter);
 
   return (
     <div className="min-h-[75vh] bg-[#F5F3ED] pb-8">
@@ -70,6 +85,35 @@ export function FavoritesView({
           </div>
         )}
 
+        {favorites.length > 0 && (
+          <div className="flex items-center gap-2 overflow-x-auto pb-1">
+            {(
+              [
+                { id: 'all', label: `Todos (${counts.all})` },
+                { id: 'activity', label: `Atividades e Roteiros (${counts.activity})` },
+                { id: 'reflection', label: `Reflexões Bíblicas (${counts.reflection})` },
+                { id: 'whatsapp', label: `Mensagens para WhatsApp (${counts.whatsapp})` },
+              ] as const
+            ).map((tab) => {
+              const active = activeFilter === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setActiveFilter(tab.id)}
+                  className={`min-h-[40px] px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 ${
+                    active
+                      ? 'bg-[#183D30] text-white'
+                      : 'bg-white text-[#17251E]/80 border border-[#17251E]/12 hover:bg-[#EAE6DC]'
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         {favorites.length === 0 ? (
           <div className="bg-white rounded-2xl p-8 sm:p-10 text-center border border-[#17251E]/10 space-y-4">
             <div className="mx-auto h-12 w-12 rounded-2xl bg-[#E9F5EE] text-[#287A50] flex items-center justify-center">
@@ -93,9 +137,22 @@ export function FavoritesView({
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
+        ) : visibleFavorites.length === 0 ? (
+          <div className="bg-white rounded-2xl p-6 text-center border border-[#17251E]/10 space-y-2">
+            <p className="font-display text-sm font-bold text-[#102D23]">
+              Nenhum item favoritado neste filtro.
+            </p>
+            <button
+              type="button"
+              onClick={() => setActiveFilter('all')}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-[#287A50] text-white text-xs sm:text-sm font-semibold"
+            >
+              Ver todos os favoritos
+            </button>
+          </div>
         ) : (
           <div className="space-y-3">
-            {favorites.map((fav) => {
+            {visibleFavorites.map((fav) => {
               if (fav.kind === 'activity') {
                 const activity = getActivityById(fav.id);
                 if (!activity) return null;
@@ -153,8 +210,8 @@ export function FavoritesView({
                     className="bg-white rounded-2xl p-4 sm:p-5 border border-[#17251E]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                   >
                     <div className="min-w-0">
-                      <p className="text-xs font-semibold text-[#6B429E] inline-flex items-center gap-1.5">
-                        <BookOpen className="w-3.5 h-3.5" />
+                      <p className="text-xs font-semibold text-[#183D30] inline-flex items-center gap-1.5">
+                        <BookOpen className="w-3.5 h-3.5 text-[#C6A36A]" />
                         <span>
                           Reflexão de 5 min · {reflection.theme} · {reflection.reference}
                         </span>
@@ -171,7 +228,7 @@ export function FavoritesView({
                           const ok = await copyTextToClipboard(
                             formatReflectionForShare(reflection)
                           );
-                          showToast(ok ? 'Reflexão copiada.' : 'Não foi possível copiar.');
+                          showToast(ok ? 'Palavra copiada.' : 'Não foi possível copiar.');
                         }}
                         className="min-h-[44px] px-3.5 py-2 rounded-xl bg-[#F5F3ED] hover:bg-[#EAE6DC] text-[#17251E] text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
                       >
@@ -180,7 +237,7 @@ export function FavoritesView({
                       </button>
                       <button
                         type="button"
-                        onClick={() => onSelectBonus('reflexoes-5-min')}
+                        onClick={() => onOpenReflection(reflection.id)}
                         className="min-h-[44px] px-4 py-2 rounded-xl bg-[#287A50] hover:bg-[#216642] text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
                       >
                         <span>Ler</span>
@@ -224,10 +281,17 @@ export function FavoritesView({
                         const ok = await copyTextToClipboard(formatWhatsAppForShare(msg));
                         showToast(ok ? 'Mensagem copiada.' : 'Não foi possível copiar.');
                       }}
+                      className="min-h-[44px] px-3.5 py-2 rounded-xl bg-[#F5F3ED] hover:bg-[#EAE6DC] text-[#17251E] text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
+                    >
+                      <Copy className="w-4 h-4 text-[#287A50]" />
+                      <span>Copiar</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => onOpenWhatsAppMessage(msg.id)}
                       className="min-h-[44px] px-4 py-2 rounded-xl bg-[#287A50] hover:bg-[#216642] text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
                     >
-                      <Copy className="w-4 h-4" />
-                      <span>Copiar</span>
+                      <span>Personalizar</span>
                     </button>
                     <button
                       type="button"
