@@ -1,0 +1,140 @@
+{
+  "archiveMeta": {
+    "offerName": "+365 ATIVIDADES E ROTEIROS PARA CÉLULAS",
+    "plannedCoreCount": 365,
+    "plannedExtraCount": 5,
+    "plannedTotalResources": 370
+  },
+  "categories": [
+    {
+      "id": "quebra-gelos",
+      "name": "Quebra-gelos",
+      "shortName": "Quebra-gelos",
+      "description": "Perguntas e dinâmicas rápidas para descontrair o ambiente logo no início da célula.",
+      "plannedCount": 60,
+      "colorName": "azul",
+      "accentColor": "#1E5AA8",
+      "softBgColor": "#EAF2FB",
+      "textColor": "#163F75",
+      "iconName": "MessageCircle",
+      "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg"
+    },
+    {
+      "id": "integracao",
+      "name": "Atividades de integração",
+      "shortName": "Integração",
+      "description": "Dinâmicas acolhedoras para aproximar visitantes e fortalecer laços entre os membros.",
+      "plannedCount": 40,
+      "colorName": "verde",
+      "accentColor": "#287A50",
+      "softBgColor": "#E9F5EE",
+      "textColor": "#184F32",
+      "iconName": "Users",
+      "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg"
+    },
+    {
+      "id": "descontracao",
+      "name": "Atividades de descontração",
+      "shortName": "Descontração",
+      "description": "Momentos leves e alegres que trazem energia positiva e risadas saudáveis ao encontro.",
+      "plannedCount": 40,
+      "colorName": "laranja",
+      "accentColor": "#C9651C",
+      "softBgColor": "#FDF1E7",
+      "textColor": "#8C420E",
+      "iconName": "Smile",
+      "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg"
+    },
+    {
+      "id": "biblicas",
+      "name": "Atividades bíblicas",
+      "shortName": "Bíblicas",
+      "description": "Estudos participativos e dinâmicas centradas na Palavra para edificar toda a célula.",
+      "plannedCount": 40,
+      "colorName": "roxo",
+      "accentColor": "#6B429E",
+      "softBgColor": "#F3EEFA",
+      "textColor": "#4A2B70",
+      "iconName": "BookOpen",
+      "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg"
+    },
+    {
+      "id": "fe-e-proposito",
+      "name": "Atividades de fé e propósito",
+      "shortName": "Fé e propósito",
+      "description": "Encontros direcionados para fortalecer a confiança em Deus e alinhar passos diários.",
+      "plannedCount": 30,
+      "colorName": "verde-água",
+      "accentColor": "#157A7A",
+      "softBgColor": "#E7F5F5",
+      "textColor": "#0E5454",
+      "iconName": "Compass",
+      "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg"
+    },
+    {
+      "id": "reflexao",
+      "name": "Atividades de reflexão",
+      "shortName": "Reflexão",
+      "description": "Conversas profundas e seguras que conduzem à maturidade cristã e ao cuidado mútuo.",
+      "plannedCount": 30,
+      "colorName": "azul índigo",
+      "accentColor": "#3C4FA3",
+      "softBgColor": "#EDEFFA",
+      "textColor": "#283673",
+      "iconName": "Lightbulb",
+      "image": "/src/assets/images/planejador_lider_mesa_1796237178990.jpg"
+    },
+    {
+      "id": "comunhao",
+      "name": "Atividades de comunhão",
+      "shortName": "Comunhão",
+      "description": "Práticas de oração, serviço e mesa compartilhada para aprofundar a unidade do grupo.",
+      "plannedCount": 25,
+      "colorName": "rosa",
+      "accentColor": "#B43C6E",
+      "softBgColor": "#FAECF2",
+      "textColor": "#7E2449",
+      "iconName": "HeartHandshake",
+      "image": "/src/assets/images/oracao_comunhao_celula_1796237175742.jpg"
+    },
+    {
+      "id": "jogos-e-desafios",
+      "name": "Jogos e desafios",
+      "shortName": "Jogos e desafios",
+      "description": "Desafios criativos em equipe para estimular participação, memória bíblica e cooperação.",
+      "plannedCount": 30,
+      "colorName": "amarelo",
+      "accentColor": "#A87710",
+      "softBgColor": "#FBF4E1",
+      "textColor": "#704E06",
+      "iconName": "Gamepad2",
+      "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg"
+    },
+    {
+      "id": "encontros-especiais",
+      "name": "Encontros especiais",
+      "shortName": "Encontros especiais",
+      "description": "Programações completas para datas comemorativas, células temáticas e noites de celebração.",
+      "plannedCount": 18,
+      "colorName": "coral",
+      "accentColor": "#C84B3E",
+      "softBgColor": "#FCECEB",
+      "textColor": "#8C2D23",
+      "iconName": "CalendarHeart",
+      "image": "/src/assets/images/oracao_comunhao_celula_1796237175742.jpg"
+    },
+    {
+      "id": "roteiros-completos",
+      "name": "Roteiros completos",
+      "shortName": "Roteiros completos",
+      "description": "Encontros prontos do início ao fim, da recepção acolhedora até a oração de encerramento.",
+      "plannedCount": 52,
+      "colorName": "verde profundo",
+      "accentColor": "#183D30",
+      "softBgColor": "#E7EFEA",
+      "textColor": "#102D23",
+      "iconName": "ClipboardList",
+      "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg"
+    }
+  ]
+}

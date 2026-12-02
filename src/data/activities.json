@@ -1,0 +1,779 @@
+[
+  {
+    "id": "qg-01",
+    "slug": "duas-gratidoes-e-um-desejo",
+    "categoryId": "quebra-gelos",
+    "title": "Duas Gratidões e Um Desejo",
+    "shortDescription": "Rodada rápida para abrir o encontro celebrando o que Deus fez na semana e acolhendo novos visitantes.",
+    "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "duration": "10 a 15 min",
+    "participants": "4 a 18 pessoas",
+    "objective": "Criar um ambiente leve e grato nos primeiros minutos da célula, permitindo que todos falem sem constrangimento.",
+    "materials": [
+      "Nenhum material obrigatório (opcional: um objeto simples para passar de mão em mão)"
+    ],
+    "steps": [
+      "Convide todos a se acomodarem em círculo e dê as boas-vindas de forma calorosa, apresentando rapidamente visitantes, se houver.",
+      "Explique a proposta: cada pessoa terá cerca de 40 segundos para compartilhar duas pequenas coisas boas da sua semana e um desejo ou pedido simples para os próximos dias.",
+      "Comece você mesmo dando um exemplo breve e natural — isso define o tom leve e evita respostas longas demais.",
+      "Passe a palavra ao participante à direita e siga em círculo até todos que desejarem participarem.",
+      "Encerre fazendo uma oração de 30 segundos agradecendo pelas vitórias compartilhadas e entregando os pedidos ao Senhor."
+    ],
+    "biblicalConnection": {
+      "reference": "Salmos 107:1",
+      "verseText": "Deem graças ao Senhor porque Ele é bom; o seu amor dura para sempre.",
+      "explanation": "Começar o encontro reconhecendo a bondade de Deus no cotidiano direciona o coração do grupo da pressa da rotina para a comunhão."
+    },
+    "reflectionQuestions": [
+      "Qual foi a pequena surpresa boa desta semana que quase passou despercebida?",
+      "Como ouvir a gratidão de outra pessoa muda o nosso próprio olhar sobre a semana?"
+    ],
+    "practicalApplication": "Anote em silêncio o desejo compartilhado pela pessoa sentada ao seu lado e ore por ela pelo menos uma vez durante a semana.",
+    "leaderTip": "Se houver visitantes tímidos, deixe claro que ninguém é obrigado a falar e comece por pessoas já habituadas ao grupo para gerar confiança.",
+    "freeEnrichmentTip": "Antes de encerrar o quebra-gelo, peça que cada pessoa diga 'estou orando por você' para quem está à sua direita. Esse gesto simples cria conexão imediata.",
+    "recommendedProductId": "dinamicas-jovens",
+    "published": true
+  },
+  {
+    "id": "qg-02",
+    "slug": "tres-palavras-da-minha-semana",
+    "categoryId": "quebra-gelos",
+    "title": "Três Palavras da Minha Semana",
+    "shortDescription": "Dinâmica expressa em que cada participante resume como chegou à célula usando apenas três palavras.",
+    "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "duration": "10 min",
+    "participants": "5 a 20 pessoas",
+    "objective": "Ajudar o líder a perceber o clima emocional do grupo rapidamente e fazer cada pessoa se sentir enxergada.",
+    "materials": [
+      "Papel e caneta (opcional, caso prefira que escrevam antes de ler)"
+    ],
+    "steps": [
+      "Peça que cada participante pense por 20 segundos em apenas três palavras que resumem sua semana até agora (por exemplo: 'correria, café e aprendizado').",
+      "Comece compartilhando suas três palavras e explique em uma única frase o porquê de uma delas.",
+      "Convide os demais participantes a compartilharem suas palavras em sequência livre ou em círculo.",
+      "Observe se alguém mencionou palavras de cansaço ou preocupação para lembrar de acolhê-la melhor no momento de oração.",
+      "Finalize reforçando que, independentemente das três palavras da semana, a célula é um lugar seguro de descanso e fé."
+    ],
+    "biblicalConnection": {
+      "reference": "Mateus 11:28",
+      "verseText": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.",
+      "explanation": "Jesus nunca exigiu que as pessoas escondessem o cansaço antes de se aproximar dEle; nomear o que vivemos abre espaço para receber cuidado."
+    },
+    "reflectionQuestions": [
+      "Entre as palavras que você escolheu, qual mais precisa ser entregue nas mãos de Deus hoje?",
+      "Que palavra você gostaria que definisse a sua próxima semana?"
+    ],
+    "practicalApplication": "Ao chegar em casa hoje, reserve cinco minutos sem celular para entregar a Deus a área mais corrida da sua semana.",
+    "leaderTip": "Mantenha o ritmo ágil e acolhedor. Se alguém abrir um assunto muito pesado, agradeça a sinceridade e diga que vão orar com carinho por isso no momento de intercessão.",
+    "freeEnrichmentTip": "Guarde as palavras mais citadas pelo grupo (como 'cansaço', 'esperança' ou 'trabalho') e use-as na oração inicial para mostrar que você realmente ouviu cada pessoa.",
+    "recommendedProductId": "artes-editaveis-divulgacao",
+    "published": true
+  },
+  {
+    "id": "int-01",
+    "slug": "teia-de-conexoes",
+    "categoryId": "integracao",
+    "title": "Teia de Conexões",
+    "shortDescription": "Dinâmica participativa com barbante que revela pontos em comum e fortalece a sensação de pertencimento.",
+    "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "duration": "15 a 20 min",
+    "participants": "6 a 18 pessoas",
+    "objective": "Integrar visitantes e antigos membros mostrando de forma visual que todos fazem parte de um mesmo corpo.",
+    "materials": [
+      "1 rolo de barbante ou lã"
+    ],
+    "steps": [
+      "Forme um círculo com todos sentados ou em pé e segure a ponta do barbante.",
+      "Diga seu nome e um fato simples sobre você (como um prato favorito, cidade onde nasceu ou algo que gosta de fazer no tempo livre).",
+      "Segurando a ponta firme, jogue o rolo de barbante para outra pessoa do círculo, dizendo algo que admira nela ou dando boas-vindas, caso seja visitante.",
+      "Quem receber o rolo segura o fio, compartilha seu nome e um fato pessoal, e lança o rolo para alguém que ainda não recebeu.",
+      "Quando todos estiverem conectados formando uma teia, peça que levantem levemente os fios juntos e percebam como o movimento de um impacta todos os outros."
+    ],
+    "biblicalConnection": {
+      "reference": "1 Coríntios 12:27",
+      "verseText": "Ora, vocês são o corpo de Cristo, e cada um de vocês, individualmente, é membro desse corpo.",
+      "explanation": "Assim como na teia de barbante cada ponto sustenta a rede inteira, na igreja e na célula ninguém é descartável — cada vida fortalece as demais."
+    },
+    "reflectionQuestions": [
+      "O que você descobriu hoje sobre alguém do grupo que ainda não sabia?",
+      "De que forma prática podemos fortalecer os laços da nossa célula além do dia do encontro?"
+    ],
+    "practicalApplication": "Converse por cinco minutos após o encerramento com alguém da célula com quem você menos costuma dialogar.",
+    "leaderTip": "Se o grupo for grande, garanta que o rolo chegue primeiro aos visitantes ou mais quietos para que ninguém fique por último se sentindo esquecido.",
+    "freeEnrichmentTip": "Ao final, corte um pequeno pedaço do barbante para cada participante levar na carteira ou na Bíblia durante a semana como lembrete de orar pela unidade da célula.",
+    "recommendedProductId": "kit-evangelismo-discipulado",
+    "published": true
+  },
+  {
+    "id": "int-02",
+    "slug": "duplas-em-tres-minutos",
+    "categoryId": "integracao",
+    "title": "Duplas em Três Minutos",
+    "shortDescription": "Conversa rápida em duplas cruzadas para quebrar barreiras entre pessoas que ainda se conhecem pouco.",
+    "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "duration": "15 min",
+    "participants": "6 a 20 pessoas",
+    "objective": "Promover conversas genuínas de um para um, diminuindo a timidez em grupos com novos integrantes.",
+    "materials": [
+      "Cronômetro no celular"
+    ],
+    "steps": [
+      "Peça que cada pessoa forme dupla com alguém com quem conversou pouco nas últimas semanas (se o número for ímpar, forme um trio).",
+      "Lance a primeira pergunta para a dupla conversar por 3 minutos: 'O que você mais gosta de fazer quando tem um sábado livre?'",
+      "Ao soar o tempo, peça que troquem de dupla e responda à segunda pergunta por mais 3 minutos: 'Quem foi uma pessoa marcante na sua caminhada de fé?'",
+      "Reúna o círculo novamente e convide 3 ou 4 voluntários a apresentarem algo legal que aprenderam sobre o colega de dupla.",
+      "Destaque como a escuta atenta transforma desconhecidos em irmãos de caminhada."
+    ],
+    "biblicalConnection": {
+      "reference": "Romanos 12:10",
+      "verseText": "Dediquem-se uns aos outros com amor fraternal. Prefiram dar honra aos outros mais do que a vocês mesmos.",
+      "explanation": "Ouvir a história de alguém com atenção genuína é uma das formas mais concretas de honrar e amar o próximo."
+    },
+    "reflectionQuestions": [
+      "Por que às vezes temos facilidade para falar, mas dificuldade para ouvir com calma?",
+      "Como podemos manter nossa célula sempre aberta para quem chega pela primeira vez?"
+    ],
+    "practicalApplication": "Envie uma mensagem curta amanhã agradecendo a uma das pessoas com quem você conversou hoje na dupla.",
+    "leaderTip": "Avise quando faltar 1 minuto para que ambos os integrantes da dupla tenham tempo equilibrado de fala.",
+    "freeEnrichmentTip": "Se houver casais na célula, proponha gentilmente que formem duplas com outras pessoas nesta atividade para ampliar as amizades no grupo.",
+    "recommendedProductId": "dinamicas-casais",
+    "published": true
+  },
+  {
+    "id": "desc-01",
+    "slug": "mimica-do-cotidiano",
+    "categoryId": "descontracao",
+    "title": "Mímica do Cotidiano Cristão",
+    "shortDescription": "Rodada divertida de mímicas leves com situações reais da rotina da igreja, da família e da célula.",
+    "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "duration": "15 a 20 min",
+    "participants": "6 a 20 pessoas",
+    "objective": "Descontrair o ambiente com alegria saudável e preparar o grupo para um encontro participativo.",
+    "materials": [
+      "Papéis dobrados com frases simples (ex.: 'procurar um versículo no Antigo Testamento', 'chegar atrasado na célula tentando não fazer barulho', 'preparar café para o grupo')",
+      "1 recipiente ou tigela"
+    ],
+    "steps": [
+      "Divida o grupo em duas equipes equilibradas e sente-as de frente uma para a outra.",
+      "Explique que um voluntário por vez sorteia um papel e tem 45 segundos para fazer a mímica sem falar nem emitir sons.",
+      "A equipe do participante tenta acertar a situação; cada acerto vale 1 ponto.",
+      "Alterne entre as equipes por 3 ou 4 rodadas para manter o ritmo animado sem estender demais o tempo.",
+      "Comemore com aplausos e faça a transição suave para a Palavra lembrando que a alegria também faz parte da vida cristã."
+    ],
+    "biblicalConnection": {
+      "reference": "Provérbios 17:22",
+      "verseText": "O coração bem-disposto é remédio eficiente, mas o espírito oprimido resseca os ossos.",
+      "explanation": "Alegria sincera e comunhão leve renovam as forças do grupo e tornam a célula um lugar para onde as pessoas têm prazer em voltar."
+    },
+    "reflectionQuestions": [
+      "O que tem trazido alegria saudável para a sua casa ultimamente?",
+      "Como equilibrar momentos descontraídos com profundidade espiritual na nossa célula?"
+    ],
+    "practicalApplication": "Separe um momento intencional de leveza e conversa sem telas com sua família ou amigos nesta semana.",
+    "leaderTip": "Evite forçar pessoas muito tímidas a fazerem mímica; permita que quem preferir participe adivinhando junto com a equipe.",
+    "freeEnrichmentTip": "Inclua duas situações internas bem-humoradas e respeitosas da própria célula (como o pão de queijo famoso do anfitrião) para gerar identificação imediata.",
+    "recommendedProductId": "dinamicas-jovens",
+    "published": true
+  },
+  {
+    "id": "desc-02",
+    "slug": "dois-fatos-e-uma-historia",
+    "categoryId": "descontracao",
+    "title": "Dois Fatos e Uma Invenção",
+    "shortDescription": "Brincadeira clássica adaptada para gerar risadas e descobertas curiosas entre os participantes.",
+    "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "duration": "15 min",
+    "participants": "5 a 16 pessoas",
+    "objective": "Estimular a espontaneidade, a escuta e o riso leve antes do momento de estudo bíblico.",
+    "materials": [
+      "Nenhum material necessário"
+    ],
+    "steps": [
+      "Peça que cada pessoa pense em três frases curtas sobre sua história: duas verdadeiras e uma inventada de forma criativa.",
+      "Convide o primeiro voluntário a ler ou dizer as três frases sem revelar qual foi inventada.",
+      "O restante do grupo vota levantando a mão em qual frase acredita ser a invenção.",
+      "O participante revela a resposta e conta brevemente o contexto curioso de um dos fatos verdadeiros.",
+      "Repita com todos os voluntários dentro do tempo planejado."
+    ],
+    "biblicalConnection": {
+      "reference": "Salmos 126:2",
+      "verseText": "Nossa boca se encheu de riso, e nossa língua de cantos de alegria.",
+      "explanation": "Quando nos reunimos como comunidade cristã, celebramos a vida que Deus nos dá e construímos memórias alegres juntos."
+    },
+    "reflectionQuestions": [
+      "Que história marcante da sua vida mostra o cuidado de Deus mesmo quando você não entendia na hora?",
+      "Por que rir juntos ajuda a derrubar barreiras entre as pessoas?"
+    ],
+    "practicalApplication": "Conte a alguém da sua família nesta semana uma memória antiga que traz gratidão ao seu coração.",
+    "leaderTip": "Peça que mantenham a brincadeira leve e positiva, evitando assuntos constrangedores ou sensíveis.",
+    "freeEnrichmentTip": "Se o grupo já se conhece há bastante tempo, desafie os participantes a escolherem fatos verdadeiros de infância — quase sempre surpreendem todos!",
+    "recommendedProductId": "kit-celulas-infantis",
+    "published": true
+  },
+  {
+    "id": "bib-01",
+    "slug": "versiculo-em-tres-olhos",
+    "categoryId": "biblicas",
+    "title": "Um Texto, Três Olhares",
+    "shortDescription": "Método participativo de leitura bíblica em que todos descobrem verdades do texto em conjunto.",
+    "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+    "duration": "25 a 30 min",
+    "participants": "4 a 16 pessoas",
+    "objective": "Tornar a leitura da Bíblia acessível e participativa, ajudando cada membro a compreender e aplicar as Escrituras.",
+    "materials": [
+      "Bíblias impressas ou no celular",
+      "Caderno ou folhas e canetas"
+    ],
+    "steps": [
+      "Escolha uma passagem curta e rica (sugestão: Marcos 4:35-41 — Jesus acalma a tempestade) e peça para alguém ler em voz alta.",
+      "Peça a uma segunda pessoa que releia o mesmo texto em outra tradução, se disponível, enquanto todos acompanham com atenção.",
+      "Divida a conversa em três perguntas-chave visíveis para todos: 1) O que este texto revela sobre Deus? 2) O que ele revela sobre as pessoas? 3) Que atitude prática ele pede de nós hoje?",
+      "Conduza a conversa dando espaço para cada pergunta por cerca de 6 a 8 minutos, incentivando que as respostas venham do próprio texto lido.",
+      "Peça que cada participante escolha uma frase do texto para guardar na semana e encerre orando com base na passagem."
+    ],
+    "biblicalConnection": {
+      "reference": "Salmos 119:105",
+      "verseText": "A tua palavra é lâmpada que ilumina os meus passos e luz que clareia o meu caminho.",
+      "explanation": "A Bíblia não foi dada apenas para informar a mente, mas para iluminar decisões concretas do nosso dia a dia."
+    },
+    "reflectionQuestions": [
+      "Qual detalhe do texto mais chamou a sua atenção hoje que talvez você não tivesse notado antes?",
+      "Em qual área da sua rotina você precisa lembrar que Jesus está no mesmo barco com você?"
+    ],
+    "practicalApplication": "Releia a passagem escolhida uma vez pela manhã nos próximos três dias, orando a partir do versículo que mais falou ao seu coração.",
+    "leaderTip": "Resista à tentação de dar uma palestra longa. Quando o silêncio acontecer após uma pergunta, aguarde 5 segundos com calma — logo alguém se sentirá confortável para participar.",
+    "freeEnrichmentTip": "Peça que cada pessoa sublinhe apenas uma palavra do texto que resume o que Deus falou com ela hoje e compartilhe essa palavra em uma rodada final de 1 minuto.",
+    "recommendedProductId": "pregacoes-prontas",
+    "published": true
+  },
+  {
+    "id": "bib-02",
+    "slug": "personagens-na-mesa",
+    "categoryId": "biblicas",
+    "title": "Personagens na Mesa",
+    "shortDescription": "Estudo interativo em que o grupo analisa uma história bíblica sob a perspectiva de cada personagem.",
+    "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+    "duration": "25 min",
+    "participants": "5 a 15 pessoas",
+    "objective": "Aprofundar a empatia e a compreensão do contexto bíblico conectando histórias das Escrituras aos dilemas atuais.",
+    "materials": [
+      "Bíblias"
+    ],
+    "steps": [
+      "Leia em grupo Lucas 19:1-10 (o encontro de Jesus com Zaqueu).",
+      "Liste com o grupo os três personagens/grupos da cena: Zaqueu, a multidão e Jesus.",
+      "Divida a célula em pequenos grupos (ou converse no círculo todo) atribuindo um personagem para cada grupo observar: o que ele sentia, o que esperava e o que mudou nele?",
+      "Ouça as percepções de cada grupo e compare como Jesus tratou Zaqueu de forma totalmente diferente da multidão.",
+      "Conclua refletindo sobre como nossa célula pode refletir o olhar acolhedor e transformador de Jesus."
+    ],
+    "biblicalConnection": {
+      "reference": "Lucas 19:10",
+      "verseText": "Pois o Filho do homem veio buscar e salvar o que estava perdido.",
+      "explanation": "Quando entramos na cena bíblica com atenção, percebemos que a graça de Jesus alcança pessoas reais e gera transformação genuína."
+    },
+    "reflectionQuestions": [
+      "Em qual personagem desta história você mais se reconhece neste momento da vida?",
+      "Como podemos acolher pessoas que se sentem distantes ou julgadas, assim como Jesus fez com Zaqueu?"
+    ],
+    "practicalApplication": "Convide alguém que normalmente não frequenta a igreja para um café ou para o próximo encontro da célula.",
+    "leaderTip": "Conduza a conversa sempre voltando ao que está escrito no texto para evitar especulações distantes da mensagem bíblica.",
+    "freeEnrichmentTip": "Pergunte ao grupo qual seria a manchete de jornal no dia seguinte em Jericó após o jantar na casa de Zaqueu — isso desperta criatividade e fixa o ensino.",
+    "recommendedProductId": "pregacoes-prontas",
+    "published": true
+  },
+  {
+    "id": "fp-01",
+    "slug": "passos-de-fe-para-os-proximos-30-dias",
+    "categoryId": "fe-e-proposito",
+    "title": "Passos de Fé para os Próximos 30 Dias",
+    "shortDescription": "Atividade prática para transformar desejos espirituais em um compromisso concreto de fé e obediência.",
+    "image": "/src/assets/images/planejador_lider_mesa_1796237178990.jpg",
+    "duration": "25 min",
+    "participants": "4 a 16 pessoas",
+    "objective": "Ajudar cada membro a sair da intenção vaga para um passo real e mensurável de crescimento espiritual.",
+    "materials": [
+      "Cartões de papel ou folhas cortadas ao meio",
+      "Canetas"
+    ],
+    "steps": [
+      "Entregue um cartão e uma caneta para cada participante.",
+      "Leia Tiago 1:22 e explique brevemente que a fé cresce quando colocamos em prática aquilo que já compreendemos da Palavra.",
+      "Peça que cada pessoa escreva no cartão um passo simples e concreto que deseja viver nos próximos 30 dias em uma área (vida de oração, leitura bíblica, perdão, serviço ou família).",
+      "Convide voluntários a compartilharem seu passo de fé sem pressão, permitindo que o grupo encoraje cada decisão.",
+      "Façam uma oração de consagração pedindo perseverança ao Espírito Santo e combinem de revisar esses cartões em quatro semanas."
+    ],
+    "biblicalConnection": {
+      "reference": "Tiago 1:22",
+      "verseText": "Sejam praticantes da palavra, e não apenas ouvintes, enganando-se a si mesmos.",
+      "explanation": "O propósito cristão ganha forma real quando a verdade que ouvimos na célula se transforma em escolhas diárias."
+    },
+    "reflectionQuestions": [
+      "Qual pequeno passo de obediência você tem adiado nos últimos meses?",
+      "O que pode ajudar você a manter esse compromisso quando a rotina apertar?"
+    ],
+    "practicalApplication": "Coloque o cartão em um lugar visível — como dentro da Bíblia ou perto da cama — e releia-o todas as segundas-feiras do mês.",
+    "leaderTip": "Ajude o grupo a escolher passos realistas e alcançáveis (ex.: 'orar 10 minutos toda manhã') em vez de promessas exageradas que geram culpa.",
+    "freeEnrichmentTip": "Anote no seu Planejador Anual a data exata daqui a 4 semanas para perguntar ao grupo como foi a jornada de cada cartão.",
+    "recommendedProductId": "devocionais-diarios",
+    "published": true
+  },
+  {
+    "id": "fp-02",
+    "slug": "mapa-dos-dons-na-celula",
+    "categoryId": "fe-e-proposito",
+    "title": "Mapa dos Dons na Célula",
+    "shortDescription": "Dinâmica encorajadora para identificar habilidades e vocações que podem abençoar a célula e a comunidade.",
+    "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+    "duration": "25 a 30 min",
+    "participants": "6 a 18 pessoas",
+    "objective": "Despertar o senso de propósito coletivo mostrando que cada participante tem algo valioso para servir.",
+    "materials": [
+      "Folhas de papel e canetas"
+    ],
+    "steps": [
+      "Leia Efésios 2:10 com o grupo e destaque que Deus preparou boas obras para cada um caminhar nelas.",
+      "Peça que cada participante escreva seu nome no topo da folha e passe a folha para a pessoa à sua direita.",
+      "Quem recebe a folha escreve em uma linha uma qualidade, talento ou dom que enxerga naquele irmão e dobra o papel ou passa adiante por 3 rodadas.",
+      "Devolva cada folha ao dono original para que leia em silêncio como o grupo enxerga a graça de Deus em sua vida.",
+      "Converse sobre como esses dons podem servir à célula no próximo mês (recepção, louvor, lanche, intercessão, visitação ou ensino)."
+    ],
+    "biblicalConnection": {
+      "reference": "Efésios 2:10",
+      "verseText": "Porque somos criação de Deus realizada em Cristo Jesus para fazermos boas obras, as quais Deus preparou antes para nós as praticarmos.",
+      "explanation": "Muitas vezes descobrimos nosso propósito quando a comunidade confirma em nós os dons que Deus já semeou."
+    },
+    "reflectionQuestions": [
+      "Alguma qualidade escrita na sua folha surpreendeu você?",
+      "De que forma você gostaria de servir mais ativamente na célula nos próximos meses?"
+    ],
+    "practicalApplication": "Escolha uma pequena responsabilidade prática na célula (como acolher visitantes ou conduzir o quebra-gelo) nas próximas semanas.",
+    "leaderTip": "Observe com atenção quem demonstra facilidade natural para cuidar e organizar — ali podem estar futuros auxiliares e novos líderes.",
+    "freeEnrichmentTip": "Fotografe a lista de áreas de serviço combinadas pelo grupo e compartilhe no WhatsApp da célula para celebrar a participação de todos.",
+    "recommendedProductId": "manual-novos-lideres",
+    "published": true
+  },
+  {
+    "id": "ref-01",
+    "slug": "mochila-das-preocupacoes",
+    "categoryId": "reflexao",
+    "title": "A Mochila das Preocupações",
+    "shortDescription": "Dinâmica simbólica profunda para identificar pesos desnecessários e descansar na provisão de Deus.",
+    "image": "/src/assets/images/oracao_comunhao_celula_1796237175742.jpg",
+    "duration": "20 a 25 min",
+    "participants": "4 a 16 pessoas",
+    "objective": "Conduzir o grupo a um momento honesto de alívio emocional e entrega espiritual por meio da oração.",
+    "materials": [
+      "Tiras de papel e canetas",
+      "1 cesta, caixa ou mochila vazia no centro da sala"
+    ],
+    "steps": [
+      "Coloque a mochila ou cesta no centro do círculo e distribua duas tiras de papel para cada pessoa.",
+      "Leia 1 Pedro 5:7 e convide o grupo a refletir em silêncio sobre ansiedades, medos ou culpas que têm carregado sozinhos.",
+      "Peça que escrevam de forma pessoal (sem precisar colocar o nome) aquilo que desejam entregar a Deus hoje.",
+      "Enquanto toca um instrumental suave ou em silêncio respeitoso, cada participante caminha até o centro e deposita seus papéis na cesta como sinal de entrega.",
+      "Reúnam-se em oração declarando confiança no cuidado de Deus sobre cada pedido ali colocado."
+    ],
+    "biblicalConnection": {
+      "reference": "1 Pedro 5:7",
+      "verseText": "Lancem sobre ele toda a sua ansiedade, porque ele tem cuidado de vocês.",
+      "explanation": "Entregar a ansiedade a Deus não é fingir que o problema não existe, mas reconhecer que não precisamos carregá-lo com nossas próprias forças."
+    },
+    "reflectionQuestions": [
+      "Por que muitas vezes insistimos em carregar sozinhos pesos que Deus já nos convidou a entregar?",
+      "Que diferença faz saber que você tem uma célula que caminha e ora com você?"
+    ],
+    "practicalApplication": "Sempre que a preocupação entregue hoje voltar à mente durante a semana, responda com uma oração breve lembrando que ela já foi confiada ao Senhor.",
+    "leaderTip": "Garanta confidencialidade absoluta: ao fim do encontro, descarte os papéis sem lê-los (avise isso ao grupo antes de escreverem, para que escrevam com total liberdade).",
+    "freeEnrichmentTip": "Se o grupo se sentir à vontade, abra espaço para quem quiser compartilhar em voz alta um pedido específico para receber imposição de mãos ou oração direta.",
+    "recommendedProductId": "30-dias-oracao-jejum",
+    "published": true
+  },
+  {
+    "id": "ref-02",
+    "slug": "termometro-do-coracao",
+    "categoryId": "reflexao",
+    "title": "Termômetro do Coração",
+    "shortDescription": "Conversa orientada para avaliar áreas essenciais da vida cristã com sinceridade e graça.",
+    "image": "/src/assets/images/planejador_lider_mesa_1796237178990.jpg",
+    "duration": "20 min",
+    "participants": "4 a 14 pessoas",
+    "objective": "Promover autoexame saudável diante de Deus, sem culpa, fortalecendo a transparência e o apoio mútuo.",
+    "materials": [
+      "Papel e caneta para cada participante"
+    ],
+    "steps": [
+      "Peça que cada pessoa escreva quatro áreas em sua folha: Relacionamento com Deus, Família/Casa, Paz interior e Comunhão com a igreja.",
+      "Convide cada um a dar em silêncio uma nota pessoal de 1 a 5 para como sente cada área hoje — apenas para reflexão própria.",
+      "Leia Provérbios 4:23 e explique que cuidar do coração começa por parar para ouvi-lo diante de Deus.",
+      "Convide quem desejar a compartilhar apenas qual das quatro áreas deseja fortalecer mais neste mês e como o grupo pode orar por ela.",
+      "Encerre formando duplas ou trios para orarem especificamente pela área escolhida por cada colega."
+    ],
+    "biblicalConnection": {
+      "reference": "Provérbios 4:23",
+      "verseText": "Acima de tudo, guarde o seu coração, pois dele depende toda a sua vida.",
+      "explanation": "A pressa nos impede de perceber desgastes silenciosos; refletir juntos à luz da Palavra renova nossa direção."
+    },
+    "reflectionQuestions": [
+      "Qual área da sua vida costuma ficar em segundo plano quando a rotina aperta?",
+      "Que pequeno ajuste de agenda ajudaria você a cuidar melhor do seu coração nesta semana?"
+    ],
+    "practicalApplication": "Bloqueie na agenda um horário fixo de 15 minutos em três dias desta semana dedicado exclusivamente à área que precisa de cuidado.",
+    "leaderTip": "Deixe claro que ninguém precisa revelar suas notas. O objetivo não é comparação, mas encorajamento mútuo.",
+    "freeEnrichmentTip": "Combine com o grupo de fazer esse mesmo termômetro novamente no fim do semestre para celebrar os avanços que Deus construiu.",
+    "recommendedProductId": "devocionais-diarios",
+    "published": true
+  },
+  {
+    "id": "com-01",
+    "slug": "circulo-de-bencao-e-intercessao",
+    "categoryId": "comunhao",
+    "title": "Círculo de Bênção e Intercessão",
+    "shortDescription": "Prática acolhedora de oração mútua e encorajamento onde cada participante recebe uma palavra de bênção.",
+    "image": "/src/assets/images/oracao_comunhao_celula_1796237175742.jpg",
+    "duration": "20 a 25 min",
+    "participants": "4 a 16 pessoas",
+    "objective": "Fortalecer a unidade espiritual da célula por meio da intercessão específica e da afirmação amorosa.",
+    "materials": [
+      "Nenhum material necessário"
+    ],
+    "steps": [
+      "Organize as cadeiras em um círculo bem próximo, favorecendo o contato visual e o acolhimento.",
+      "Leia Tiago 5:16 destacando o valor de orarmos uns pelos outros com sinceridade.",
+      "Peça que cada pessoa compartilhe em uma frase um pedido específico pelo qual gostaria de receber oração hoje.",
+      "Combine que cada participante vai orar em voz alta (de forma curta e natural, 30 a 40 segundos) pela pessoa sentada à sua esquerda, abençoando sua vida e apresentando seu pedido.",
+      "Encerre com todos juntos declarando uma breve oração de gratidão pela família que a célula representa."
+    ],
+    "biblicalConnection": {
+      "reference": "Tiago 5:16",
+      "verseText": "Portanto, confessem os seus pecados uns aos outros e orem uns pelos outros para serem curados. A oração de um justo é poderosa e eficaz.",
+      "explanation": "Quando oramos especificamente pelo nome e necessidade do irmão, o amor deixa de ser teoria e se torna cuidado real."
+    },
+    "reflectionQuestions": [
+      "Como você se sente ao ouvir alguém apresentando seu nome e seu pedido diante de Deus?",
+      "De que modo podemos lembrar uns dos outros em oração ao longo da semana?"
+    ],
+    "practicalApplication": "No meio da semana, envie uma mensagem rápida para a pessoa por quem você orou hoje perguntando como ela está.",
+    "leaderTip": "Se alguém se sentir tímido para orar em voz alta, combine discretamente que pode fazer uma oração silenciosa e encerrar dizendo 'em nome de Jesus, amém'.",
+    "freeEnrichmentTip": "Crie uma lista simples de pedidos respondidos no caderno da célula e leia os testemunhos no final do mês — isso edifica tremendamente a fé do grupo.",
+    "recommendedProductId": "30-dias-oracao-jejum",
+    "published": true
+  },
+  {
+    "id": "com-02",
+    "slug": "mesa-da-gratidao-compartilhada",
+    "categoryId": "comunhao",
+    "title": "Mesa da Gratidão Compartilhada",
+    "shortDescription": "Momento intencional ao redor do lanche onde o partir do pão se torna expressão viva de comunhão cristã.",
+    "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "duration": "25 min",
+    "participants": "6 a 20 pessoas",
+    "objective": "Resgatar o valor bíblico da mesa compartilhada, aproximando corações com simplicidade e hospitalidade.",
+    "materials": [
+      "Lanche simples trazido em conjunto pelo grupo (pães, bolo, frutas, café ou suco)"
+    ],
+    "steps": [
+      "Antes de servir o lanche, reúna todos ao redor da mesa e leia Atos 2:46-47.",
+      "Relembre que na igreja primitiva o partir do pão nas casas era parte central da vida cristã, marcado por alegria e sinceridade de coração.",
+      "Convide cada participante a servir primeiro o prato ou copo da pessoa ao lado antes de servir o seu próprio.",
+      "Durante a comunhão à mesa, lance uma pergunta coletiva: 'Qual refeição ou momento em família você guarda com mais carinho na memória?'",
+      "Agradeça especialmente aos anfitriões que abriram a casa e encerram com uma bênção sobre os lares presentes."
+    ],
+    "biblicalConnection": {
+      "reference": "Atos 2:46",
+      "verseText": "Todos os dias, continuavam a reunir-se no pátio do templo. Partiam o pão em casa e juntos participavam das refeições, com alegria e sinceridade de coração.",
+      "explanation": "A comunhão à mesa quebra formalidades, acolhe visitantes e lembra que a fé cristã é vivida em família."
+    },
+    "reflectionQuestions": [
+      "O que torna uma casa verdadeiramente acolhedora para quem chega?",
+      "Quem ao nosso redor precisa ser convidado para sentar à mesa conosco?"
+    ],
+    "practicalApplication": "Pratique hospitalidade simples nesta semana: ofereça um café, um lanche ou um tempo sem pressa a alguém que precisa de companhia.",
+    "leaderTip": "Reforce sempre que o valor está na comunhão e não na sofisticação da comida — lanches simples evitam sobrecarregar os anfitriões.",
+    "freeEnrichmentTip": "Organize uma pequena escala voluntária de lanche para as próximas semanas, dividindo itens simples entre duas ou três pessoas por encontro.",
+    "recommendedProductId": "dinamicas-casais",
+    "published": true
+  },
+  {
+    "id": "jd-01",
+    "slug": "desafio-biblico-relampago",
+    "categoryId": "jogos-e-desafios",
+    "title": "Desafio Bíblico Relâmpago",
+    "shortDescription": "Quiz amistoso em equipes com perguntas acessíveis para revisar histórias e versículos da Bíblia.",
+    "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "duration": "20 min",
+    "participants": "6 a 20 pessoas",
+    "objective": "Despertar o interesse pela leitura bíblica de maneira colaborativa, incluindo tanto iniciantes quanto leitores experientes.",
+    "materials": [
+      "Bíblias",
+      "Lista com 8 a 10 perguntas preparadas pelo líder",
+      "Folha para anotar os pontos"
+    ],
+    "steps": [
+      "Divida a célula em duas ou três equipes misturando pessoas que leem a Bíblia há mais tempo com visitantes ou novos na fé.",
+      "Explique que todas as equipes podem consultar a Bíblia (e a rodada bônus é encontrar um versículo mais rápido).",
+      "Faça perguntas alternadas de nível leve e médio (ex.: 'Quem foi engolido por um grande peixe?', 'Qual livro vem logo após os Evangelhos?', 'Em qual cidade Jesus cresceu?', 'Encontre e leia Filipenses 4:13').",
+      "Dê 30 segundos para a equipe consultar e responder em conjunto, celebrando cada acerto.",
+      "Ao final, parabenize todas as equipes e destaque uma lição central de um dos versículos lidos."
+    ],
+    "biblicalConnection": {
+      "reference": "Josué 1:8",
+      "verseText": "Não deixe de falar as palavras deste Livro da Lei e de meditar nele de dia e de noite, para que você cumpra fielmente tudo o que nele está escrito.",
+      "explanation": "Familiarizar-se com as Escrituras em comunidade torna a leitura bíblica mais viva, acessível e prazerosa."
+    },
+    "reflectionQuestions": [
+      "Qual história ou livro da Bíblia você tem mais vontade de conhecer melhor este ano?",
+      "Como podemos incentivar uns aos outros a ler a Palavra durante a semana?"
+    ],
+    "practicalApplication": "Escolha um Evangelho (como Marcos ou João) e leia um capítulo curto por dia durante esta semana.",
+    "leaderTip": "Sempre forme equipes equilibradas para que ninguém se sinta envergonhado caso ainda esteja aprendendo a manusear a Bíblia.",
+    "freeEnrichmentTip": "Inclua uma rodada final chamada 'Versículo da Minha Vida', onde cada equipe escolhe um versículo querido e explica em 30 segundos por que ele encoraja o grupo.",
+    "recommendedProductId": "dinamicas-jovens",
+    "published": true
+  },
+  {
+    "id": "jd-02",
+    "slug": "torre-da-unidade",
+    "categoryId": "jogos-e-desafios",
+    "title": "Torre da Unidade",
+    "shortDescription": "Desafio criativo em equipes para construir a estrutura mais firme com folhas de papel, ilustrando cooperação.",
+    "image": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "duration": "20 min",
+    "participants": "6 a 20 pessoas",
+    "objective": "Demonstrar na prática como planejamento, escuta e cooperação superam esforços isolados na vida da célula.",
+    "materials": [
+      "10 folhas de papel sulfite ou rascunho por equipe",
+      "1 rolo pequeno de fita adesiva por equipe (opcional)"
+    ],
+    "steps": [
+      "Divida os participantes em equipes de 3 a 5 pessoas e entregue exatamente o mesmo material para cada grupo.",
+      "Lance o desafio: em 7 minutos, cada equipe deve construir a torre de papel mais alta que consiga ficar em pé sozinha por 10 segundos.",
+      "Avise quando faltarem 2 minutos para estimular a cooperação final.",
+      "Teste todas as torres juntas, meça de forma descontraída e aplauda a criatividade de cada grupo.",
+      "Conduza uma breve conversa sobre como foi decidir juntos, ouvir ideias diferentes e sustentar a base da torre."
+    ],
+    "biblicalConnection": {
+      "reference": "Eclesiastes 4:9-10",
+      "verseText": "É melhor ter companhia do que estar sozinho, porque maior é a recompensa do trabalho de duas pessoas. Se um cair, o amigo pode ajudá-lo a levantar-se.",
+      "explanation": "Assim como uma torre precisa de base firme e trabalho coordenado, a célula cresce e permanece estável quando caminhamos unidos."
+    },
+    "reflectionQuestions": [
+      "O que mais ajudou a sua equipe a trabalhar bem durante o desafio?",
+      "Como o cuidado com a 'base' da nossa fé e comunhão sustenta a célula nos momentos difíceis?"
+    ],
+    "practicalApplication": "Identifique alguém que esteja enfrentando um desafio sozinho e ofereça ajuda prática ou apoio em oração nesta semana.",
+    "leaderTip": "Observe as dinâmicas de liderança natural durante o jogo — é um ótimo exercício para incentivar membros mais quietos a darem ideias.",
+    "freeEnrichmentTip": "Se não houver fita adesiva disponível, o desafio fica ainda mais criativo apenas dobrando e encaixando as folhas de papel!",
+    "recommendedProductId": "kit-multiplicacao",
+    "published": true
+  },
+  {
+    "id": "esp-01",
+    "slug": "noite-dos-amigos-celula-aberta",
+    "categoryId": "encontros-especiais",
+    "title": "Noite dos Amigos (Célula Aberta)",
+    "shortDescription": "Programação acolhedora e completa pensada especialmente para receber convidados e amigos pela primeira vez.",
+    "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "duration": "75 a 90 min",
+    "participants": "8 a 25 pessoas",
+    "objective": "Criar uma experiência memorável, natural e cheia de amor cristão para amigos, vizinhos e familiares visitantes.",
+    "materials": [
+      "Lanche caprichado preparado em conjunto",
+      "Pequeno cartão de boas-vindas ou marcador de página para convidados",
+      "Música ambiente leve para a chegada"
+    ],
+    "steps": [
+      "Recepção intencional (15 min): receba cada convidado na porta pelo nome, apresente aos membros e ofereça água ou café logo na chegada.",
+      "Quebra-gelo inclusivo (10 min): faça uma rodada leve perguntando o nome e 'um lugar que você gostaria muito de conhecer'. Evite jargões internos da igreja.",
+      "Louvor acessível (10 min): cante 1 ou 2 canções conhecidas de gratidão e paz, deixando todos à vontade para acompanhar ou apenas ouvir.",
+      "Palavra de esperança (20 min): compartilhe uma mensagem clara e acolhedora baseada em João 10:10 sobre a vida plena e a paz que Jesus oferece, usando exemplos do cotidiano.",
+      "Oração simples e comunhão à mesa (25 min): faça uma oração abençoando cada convidado e abra a mesa do lanche com bastante tempo para conversa espontânea."
+    ],
+    "biblicalConnection": {
+      "reference": "João 10:10",
+      "verseText": "Eu vim para que tenham vida, e a tenham plenamente.",
+      "explanation": "O coração do evangelho é um convite aberto à vida abundante, paz e reconciliação com Deus em Cristo."
+    },
+    "reflectionQuestions": [
+      "O que faz você se sentir verdadeiramente bem-vindo em um lugar novo?",
+      "Onde você tem buscado paz e sentido nos dias mais corridos?"
+    ],
+    "practicalApplication": "No dia seguinte, envie uma mensagem carinhosa a cada convidado agradecendo a presença e se colocando à disposição para orar por ele.",
+    "leaderTip": "Combine com os membros da célula na semana anterior para que não fiquem conversando apenas entre si — cada membro pode cuidar de acolher um convidado.",
+    "freeEnrichmentTip": "Monte uma lista de oração com os nomes dos amigos convidados sete dias antes do encontro e ore por eles junto com o grupo pelo WhatsApp.",
+    "recommendedProductId": "kit-evangelismo-discipulado",
+    "published": true
+  },
+  {
+    "id": "esp-02",
+    "slug": "noite-de-gratidao-e-testemunhos",
+    "categoryId": "encontros-especiais",
+    "title": "Noite de Gratidão e Testemunhos",
+    "shortDescription": "Encontro especial de celebração para relembrar respostas de oração e consagrar a nova estação da célula.",
+    "image": "/src/assets/images/oracao_comunhao_celula_1796237175742.jpg",
+    "duration": "75 min",
+    "participants": "6 a 22 pessoas",
+    "objective": "Celebrar a fidelidade de Deus no semestre ou ano, renovando a fé do grupo por meio de testemunhos reais.",
+    "materials": [
+      "Folhas pequenas ou post-its e canetas",
+      "1 pote de vidro transparente ('Pote da Gratidão')",
+      "Lanche comemorativo simples"
+    ],
+    "steps": [
+      "Boas-vindas e preparação do ambiente (10 min): receba o grupo com alegria e entregue duas folhas pequenas a cada participante.",
+      "Louvor de ação de graças (15 min): conduza duas canções de gratidão lembrando o cuidado de Deus sobre cada casa.",
+      "Pote da Gratidão (20 min): peça que escrevam uma resposta de oração ou motivo de gratidão recente; convide voluntários a compartilharem seus testemunhos antes de colocar o papel no pote.",
+      "Palavra breve (15 min): leia Salmos 103:1-5 reforçando a importância de não esquecermos os benefícios do Senhor.",
+      "Oração de envio e celebração à mesa (15 min): orem agradecendo pelo ciclo vivido e consagrando os próximos meses da célula, seguindo para o lanche."
+    ],
+    "biblicalConnection": {
+      "reference": "Salmos 103:2",
+      "verseText": "Bendiga o Senhor a minha alma! Não esqueça nenhuma de suas bênçãos!",
+      "explanation": "Relembrar publicamente o que Deus fez fortalece nossa confiança para os desafios que ainda virão."
+    },
+    "reflectionQuestions": [
+      "Qual foi a maior lição que Deus ensinou a você nos últimos meses?",
+      "De que forma ouvir o testemunho de um irmão renova a sua própria fé?"
+    ],
+    "practicalApplication": "Guarde o Pote da Gratidão com o anfitrião da célula para continuar adicionando novas respostas de oração ao longo do ano.",
+    "leaderTip": "Avise com antecedência a dois participantes que viveram algo marcante para que estejam preparados para iniciar os testemunhos com naturalidade.",
+    "freeEnrichmentTip": "Tire uma foto do grupo reunido no final da noite para registrar essa memória especial e compartilhar no grupo da célula com um versículo de gratidão.",
+    "recommendedProductId": "kit-multiplicacao",
+    "published": true
+  },
+  {
+    "id": "rot-01",
+    "slug": "roteiro-descansando-no-cuidado-de-deus",
+    "categoryId": "roteiros-completos",
+    "title": "Roteiro Semanal: Descansando no Cuidado de Deus",
+    "shortDescription": "Encontro completo de 75 minutos baseado no Salmo 23, estruturado da recepção até a oração final.",
+    "image": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "duration": "75 min",
+    "participants": "6 a 18 pessoas",
+    "objective": "Conduzir a célula a renovar a confiança na direção e no cuidado pastoral de Jesus em meio às pressões da rotina.",
+    "materials": [
+      "Bíblias",
+      "Caixa de som ou violão (opcional para o louvor)",
+      "Água, café ou lanche simples"
+    ],
+    "meetingStages": [
+      {
+        "stageName": "1. Recepção e Boas-vindas",
+        "duration": "10 min",
+        "instructions": "Receba todos com sorriso e cordialidade na porta. Ofereça água ou café, apresente visitantes e ajude todos a se acomodarem no círculo sem pressa."
+      },
+      {
+        "stageName": "2. Quebra-gelo: Meu lugar de descanso",
+        "duration": "10 min",
+        "instructions": "Pergunte em círculo: 'Quando a semana foi muito puxada, qual é o lugar ou a atividade simples que mais ajuda você a descansar?' Comece respondendo de forma breve e leve."
+      },
+      {
+        "stageName": "3. Louvor e Adoração",
+        "duration": "10 min",
+        "instructions": "Faça uma breve oração abrindo o encontro e conduza duas canções tranquilas sobre a fidelidade e presença de Deus (ao vivo ou em áudio ambiente)."
+      },
+      {
+        "stageName": "4. Palavra e Compartilhamento (Salmos 23:1-6)",
+        "duration": "25 min",
+        "instructions": "Leia o Salmo 23 em voz alta. Destaque três verdades curtas: (1) Deus supre com suficiência ('nada me faltará'), (2) Deus guia nos caminhos e nos vales escuros ('Tu estás comigo'), e (3) a bondade e misericórdia de Deus nos acompanham todos os dias. Em seguida, conduza as perguntas de reflexão deixando o grupo conversar."
+      },
+      {
+        "stageName": "5. Aplicação Prática da Semana",
+        "duration": "5 min",
+        "instructions": "Convide cada pessoa a escolher um versículo do Salmo 23 para reler nas manhãs desta semana sempre que a ansiedade tentar dominar."
+      },
+      {
+        "stageName": "6. Oração Final e Encerramento",
+        "duration": "15 min",
+        "instructions": "Ouça brevemente os pedidos de oração do grupo, ore em unidade entregando cada família ao Bom Pastor, dê os avisos da igreja e encerre convidando todos para o momento de comunhão."
+      }
+    ],
+    "steps": [
+      "Prepare o ambiente 15 minutos antes, conferindo cadeiras em círculo e ventilação.",
+      "Siga a sequência das seis etapas respeitando o tempo aproximado para não cansar o grupo.",
+      "Conduza a palavra de forma dialogada, incentivando todos a participarem com suas experiências.",
+      "Termine no horário combinado e permaneça disponível para conversar individualmente com quem precisar."
+    ],
+    "biblicalConnection": {
+      "reference": "Salmos 23:1-4",
+      "verseText": "O Senhor é o meu pastor; de nada terei falta. Em verdes pastagens me faz repousar e me conduz a águas tranquilas; restaura-me o vigor.",
+      "explanation": "O Salmo 23 nos lembra que a paz não depende de um cenário perfeito, mas da companhia constante do Pastor que conhece cada passo do caminho."
+    },
+    "reflectionQuestions": [
+      "Qual versículo do Salmo 23 mais fala à sua realidade nesta semana?",
+      "Em que momentos você percebe mais dificuldade para descansar na direção de Deus?",
+      "Como podemos lembrar uns aos outros do cuidado de Deus quando alguém do grupo atravessa um vale difícil?"
+    ],
+    "practicalApplication": "Leia o Salmo 23 em voz baixa durante três manhãs desta semana, substituindo a pressa inicial do dia por uma oração de confiança.",
+    "leaderTip": "Evite alongar os avisos no final. Mantenha o encerramento leve e pontual para que famílias com crianças ou pessoas que acordam cedo consigam voltar sempre.",
+    "freeEnrichmentTip": "No dia seguinte ao encontro, envie o Salmo 23 no grupo de WhatsApp da célula perguntando qual frase ficou viva no coração de cada participante.",
+    "recommendedProductId": "pregacoes-prontas",
+    "published": true
+  },
+  {
+    "id": "rot-02",
+    "slug": "roteiro-construindo-sobre-a-rocha",
+    "categoryId": "roteiros-completos",
+    "title": "Roteiro Semanal: Construindo a Vida sobre a Rocha",
+    "shortDescription": "Roteiro completo de 75 minutos sobre firmeza na Palavra em Mateus 7:24-27, da chegada à bênção final.",
+    "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+    "duration": "75 min",
+    "participants": "6 a 18 pessoas",
+    "objective": "Fortalecer decisões práticas baseadas nos ensinamentos de Jesus para que a fé resista às tempestades cotidianas.",
+    "materials": [
+      "Bíblias",
+      "1 folha de papel e caneta (opcional para anotações pessoais)"
+    ],
+    "meetingStages": [
+      {
+        "stageName": "1. Recepção e Acolhimento",
+        "duration": "10 min",
+        "instructions": "Receba os participantes com calor humano, incentive o cumprimento entre todos e dedique atenção especial a quem está chegando pela primeira vez."
+      },
+      {
+        "stageName": "2. Quebra-gelo: Um conselho que valeu ouro",
+        "duration": "10 min",
+        "instructions": "Convide cada pessoa a responder rapidamente: 'Qual foi o melhor conselho prático que você já recebeu na vida e realmente colocou em prática?'"
+      },
+      {
+        "stageName": "3. Louvor e Oração de Abertura",
+        "duration": "10 min",
+        "instructions": "Orem entregando o encontro a Deus e cantem uma ou duas músicas de confiança e entrega ao Senhor."
+      },
+      {
+        "stageName": "4. Palavra e Diálogo (Mateus 7:24-27)",
+        "duration": "25 min",
+        "instructions": "Leia Mateus 7:24-27. Destaque que a tempestade veio sobre as duas casas — a diferença não foi a ausência de lutas, mas o alicerce. O construtor prudente ouviu e praticou as palavras de Jesus. Abra para conversa com as perguntas de reflexão."
+      },
+      {
+        "stageName": "5. Desafio Prático",
+        "duration": "5 min",
+        "instructions": "Peça que cada participante escolha um ensinamento simples de Jesus (perdoar, falar com mansidão, servir ou orar diariamente) para colocar em prática intencionalmente esta semana."
+      },
+      {
+        "stageName": "6. Intercessão e Encerramento",
+        "duration": "15 min",
+        "instructions": "Forme duplas ou trios para orarem pelos pedidos uns dos outros. Finalize com uma oração coletiva declarando firmeza sobre cada casa, dê os avisos e convide para a comunhão."
+      }
+    ],
+    "steps": [
+      "Revise o texto de Mateus 7:24-27 com antecedência e anote um exemplo real da sua própria semana.",
+      "Conduza cada etapa com naturalidade, cuidando para que todos tenham espaço de fala.",
+      "Finalize a oração abençoando os lares, o trabalho e a saúde de todos os presentes."
+    ],
+    "biblicalConnection": {
+      "reference": "Mateus 7:24-25",
+      "verseText": "Portanto, quem ouve estas minhas palavras e as pratica é como um homem prudente que construiu a sua casa sobre a rocha. Caiu a chuva, transbordaram os rios, sopraram os ventos e deram contra aquela casa, e ela não caiu, porque tinha seus alicerces na rocha.",
+      "explanation": "Ouvir a Palavra é o começo, mas praticá-la no dia a dia é o que firma nossa vida diante dos ventos inesperados."
+    },
+    "reflectionQuestions": [
+      "Por que às vezes sabemos o que é certo fazer segundo a Bíblia, mas adiamos a prática?",
+      "Em que momentos você percebeu que um hábito espiritual simples sustentou sua fé em um dia difícil?",
+      "Qual atitude concreta pode fortalecer o alicerce da sua família nesta semana?"
+    ],
+    "practicalApplication": "Escolha uma decisão prática que você sabe que agrada a Deus e dê o primeiro passo nela ainda nas próximas 48 horas.",
+    "leaderTip": "Compartilhe também uma área em que você mesmo está aprendendo a praticar a Palavra — a vulnerabilidade equilibrada do líder encoraja o grupo a ser sincero.",
+    "freeEnrichmentTip": "Convide um participante da célula para conduzir o quebra-gelo da próxima semana: essa pequena delegação desperta novos líderes na prática.",
+    "recommendedProductId": "manual-novos-lideres",
+    "published": true
+  }
+]

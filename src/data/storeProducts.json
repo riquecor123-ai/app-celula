@@ -1,0 +1,192 @@
+[
+  {
+    "id": "pregacoes-prontas",
+    "slug": "52-pregacoes-prontas-para-celulas",
+    "title": "52 Pregações Prontas para Células",
+    "shortBenefit": "Um ano inteiro de esboços claros, bíblicos e aplicáveis para conduzir a palavra com segurança.",
+    "fullDescription": "Coleção completa com 52 mensagens estruturadas especialmente para o ambiente de pequenos grupos: introdução acolhedora, texto bíblico central, três pontos objetivos, perguntas de diálogo e oração final.",
+    "highlights": [
+      "52 mensagens organizadas para cada semana do ano",
+      "Linguagem acessível, bíblica e interdenominacional",
+      "Perguntas prontas para estimular o compartilhamento"
+    ],
+    "priceFormatted": "R$ 19,90",
+    "priceCents": 1990,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+    "coverAccent": "#183D30",
+    "coverBadgeLabel": "Palavra semanal"
+  },
+  {
+    "id": "dinamicas-jovens",
+    "slug": "mais-100-dinamicas-para-jovens",
+    "title": "+100 Dinâmicas para Jovens",
+    "shortBenefit": "Atividades atuais, criativas e cheias de energia para engajar células de adolescentes e jovens.",
+    "fullDescription": "Mais de cem dinâmicas testadas em grupos jovens, unindo descontração inteligente, conversas relevantes sobre identidade e fé, além de desafios em equipe com materiais simples.",
+    "highlights": [
+      "Mais de 100 atividades com passo a passo objetivo",
+      "Temas atuais conectados à Palavra de Deus",
+      "Ideal para células jovens, acampamentos e retiros"
+    ],
+    "priceFormatted": "R$ 14,90",
+    "priceCents": 1490,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "coverAccent": "#C9651C",
+    "coverBadgeLabel": "Jovens e adolescentes"
+  },
+  {
+    "id": "dinamicas-casais",
+    "slug": "mais-100-dinamicas-para-casais",
+    "title": "+100 Dinâmicas para Casais",
+    "shortBenefit": "Exercícios práticos de diálogo, cumplicidade e fé para fortalecer casamentos na sua célula.",
+    "fullDescription": "Seleção cuidadosa de mais de cem atividades desenhadas para células de casais, noites românticas na igreja e grupos familiares, promovendo escuta ativa, perdão e aliança cristã.",
+    "highlights": [
+      "Dinâmicas leves para aproximar casais novos e antigos",
+      "Roteiros de conversa saudável e edificação conjugal",
+      "Base bíblica sólida para a família cristã"
+    ],
+    "priceFormatted": "R$ 14,90",
+    "priceCents": 1490,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "coverAccent": "#B43C6E",
+    "coverBadgeLabel": "Família e aliança"
+  },
+  {
+    "id": "30-dias-oracao-jejum",
+    "slug": "30-dias-de-oracao-e-jejum",
+    "title": "30 Dias de Oração e Jejum",
+    "shortBenefit": "Guia diário estruturado para conduzir sua célula em um mês de busca espiritual e unidade.",
+    "fullDescription": "Um roteiro completo de 30 dias com versículo diário, direção de oração pela família, igreja e cidade, orientações práticas sobre jejum saudável e encontros semanais de intercessão.",
+    "highlights": [
+      "30 direções diárias de oração para compartilhar no grupo",
+      "Orientações bíblicas claras e equilibradas sobre jejum",
+      "4 encontros especiais de oração em grupo"
+    ],
+    "priceFormatted": "R$ 12,90",
+    "priceCents": 1290,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/oracao_comunhao_celula_1796237175742.jpg",
+    "coverAccent": "#3C4FA3",
+    "coverBadgeLabel": "Vida devocional"
+  },
+  {
+    "id": "kit-evangelismo-discipulado",
+    "slug": "kit-evangelismo-e-discipulado",
+    "title": "Kit Evangelismo e Discipulado",
+    "shortBenefit": "Roteiros acolhedores para receber visitantes e acompanhar novos decididos passo a passo.",
+    "fullDescription": "Material prático para transformar sua célula em uma porta aberta para amigos e familiares, com estudos iniciais de discipulado, roteiros de acolhimento e planos de acompanhamento semanal.",
+    "highlights": [
+      "8 estudos iniciais de discipulado para novos na fé",
+      "Guia de acolhimento natural para visitantes",
+      "Roteiros para encontros evangelísticos em casa"
+    ],
+    "priceFormatted": "R$ 19,90",
+    "priceCents": 1990,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/hero_celula_banner_1796237173452.jpg",
+    "coverAccent": "#1E5AA8",
+    "coverBadgeLabel": "Alcance e cuidado"
+  },
+  {
+    "id": "kit-multiplicacao",
+    "slug": "kit-multiplicacao-de-celulas",
+    "title": "Kit Multiplicação de Células",
+    "shortBenefit": "Plano claro de transição saudável para multiplicar sua célula sem perder a comunhão.",
+    "fullDescription": "Passo a passo completo para preparar anfitriões, alinhar expectativas do grupo, organizar a celebração de envio e acompanhar as primeiras semanas da nova célula com paz e unidade.",
+    "highlights": [
+      "Cronograma prático de 8 semanas pré-multiplicação",
+      "Checklists para líderes, auxiliares e anfitriões",
+      "Roteiro especial para a noite de envio e celebração"
+    ],
+    "priceFormatted": "R$ 27,90",
+    "priceCents": 2790,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/planejador_lider_mesa_1796237178990.jpg",
+    "coverAccent": "#287A50",
+    "coverBadgeLabel": "Crescimento saudável"
+  },
+  {
+    "id": "manual-novos-lideres",
+    "slug": "manual-de-formacao-de-novos-lideres",
+    "title": "Manual de Formação de Novos Líderes",
+    "shortBenefit": "Treinamento objetivo em módulos para levantar e capacitar auxiliares com confiança.",
+    "fullDescription": "Guia estruturado para mentorear líderes em treinamento dentro da própria célula, abordando caráter cristão, condução de conversas, cuidado pastoral básico e organização semanal.",
+    "highlights": [
+      "6 módulos práticos de mentoria presencial ou em grupo",
+      "Exercícios de liderança compartilhada na célula",
+      "Guia de postura, escuta e resolução de imprevistos"
+    ],
+    "priceFormatted": "R$ 27,90",
+    "priceCents": 2790,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+    "coverAccent": "#102D23",
+    "coverBadgeLabel": "Capacitação"
+  },
+  {
+    "id": "devocionais-diarios",
+    "slug": "mais-365-devocionais-diarios",
+    "title": "+365 Devocionais Diários",
+    "shortBenefit": "Uma leitura bíblica curta por dia para alimentar sua fé pessoal e inspirar sua célula.",
+    "fullDescription": "Mais de 365 meditações diárias com versículo selecionado, reflexão direta de três minutos e desafio prático para enviar ao grupo pela manhã ou usar no seu tempo devocional.",
+    "highlights": [
+      "Leituras rápidas para todos os dias do ano",
+      "Fácil de copiar e enviar no grupo da célula",
+      "Temas de fé, esperança, sabedoria e gratidão"
+    ],
+    "priceFormatted": "R$ 19,90",
+    "priceCents": 1990,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/planejador_lider_mesa_1796237178990.jpg",
+    "coverAccent": "#157A7A",
+    "coverBadgeLabel": "Jornada anual"
+  },
+  {
+    "id": "kit-celulas-infantis",
+    "slug": "kit-celulas-infantis",
+    "title": "Kit Células Infantis",
+    "shortBenefit": "Histórias bíblicas envolventes e atividades lúdicas para incluir crianças com alegria e propósito.",
+    "fullDescription": "Recursos prontos para quem lidera células de crianças ou precisa de atividades organizadas para os filhos dos participantes enquanto os adultos se reúnem.",
+    "highlights": [
+      "Lições bíblicas adaptadas por faixa etária",
+      "Brincadeiras dirigidas com materiais simples de casa",
+      "Roteiros curtos que mantêm a atenção das crianças"
+    ],
+    "priceFormatted": "R$ 19,90",
+    "priceCents": 1990,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/dinamica_integracao_grupo_1796237174775.jpg",
+    "coverAccent": "#A87710",
+    "coverBadgeLabel": "Ministério infantil"
+  },
+  {
+    "id": "artes-editaveis-divulgacao",
+    "slug": "mais-100-artes-editaveis-para-divulgacao",
+    "title": "+100 Artes Editáveis para Divulgação",
+    "shortBenefit": "Modelos limpos e profissionais para convites, avisos e encontros especiais em minutos.",
+    "fullDescription": "Biblioteca de artes prontas e fáceis de personalizar no celular para divulgar sua célula no WhatsApp e redes sociais com uma comunicação acolhedora e bem cuidada.",
+    "highlights": [
+      "Convites semanais, avisos de endereço e datas especiais",
+      "Layouts limpos pensados para visualização no celular",
+      "Edição rápida de textos, horários e nome da célula"
+    ],
+    "priceFormatted": "R$ 17,90",
+    "priceCents": 1790,
+    "status": "draft",
+    "checkoutUrl": "",
+    "coverImage": "/src/assets/images/mensagens_lider_celular_1796237177906.jpg",
+    "coverAccent": "#6B429E",
+    "coverBadgeLabel": "Comunicação visual"
+  }
+]

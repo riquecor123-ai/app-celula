@@ -1,0 +1,142 @@
+{
+  "bonuses": [
+    {
+      "id": "planejador-anual",
+      "numberLabel": "Bônus 01",
+      "title": "Planejador Anual do Líder de Célula",
+      "shortDescription": "Organize datas, temas, atividades e anotações durante as 52 semanas do ano.",
+      "image": "/src/assets/images/planejador_lider_mesa_1796237178990.jpg",
+      "accentColor": "#287A50"
+    },
+    {
+      "id": "reflexoes-5-min",
+      "numberLabel": "Bônus 02",
+      "title": "+100 Palavras e Reflexões Bíblicas de 5 Minutos",
+      "shortDescription": "Mensagens curtas organizadas por temas com versículos, reflexão e aplicação prática.",
+      "image": "/src/assets/images/estudo_biblico_grupo_1796237173665.jpg",
+      "accentColor": "#6B429E"
+    },
+    {
+      "id": "mensagens-whatsapp",
+      "numberLabel": "Bônus 03",
+      "title": "+100 Mensagens Prontas para WhatsApp da Célula",
+      "shortDescription": "Convites, lembretes, acolhimento, aniversários e encorajamento prontos para copiar.",
+      "image": "/src/assets/images/mensagens_lider_celular_1796237177906.jpg",
+      "accentColor": "#1E5AA8"
+    }
+  ],
+  "reflections": [
+    {
+      "id": "ref-paz-meio-pressa",
+      "theme": "Paz",
+      "title": "A paz que guarda a mente na semana corrida",
+      "duration": "5 min",
+      "reference": "Filipenses 4:6-7",
+      "verseText": "Não andem ansiosos por coisa alguma, mas em tudo, pela oração e súplicas, e com ação de graças, apresentem seus pedidos a Deus. E a paz de Deus, que excede todo o entendimento, guardará o coração e a mente de vocês em Cristo Jesus.",
+      "message": [
+        "Quase todos chegamos à célula carregando uma lista silenciosa de preocupações: contas, trabalho, família e decisões pendentes. O apóstolo Paulo não ignora esse peso; ele nos oferece uma troca concreta.",
+        "Em vez de guardar a ansiedade no peito, somos convidados a entregá-la em oração acompanhada de gratidão. A gratidão lembra ao coração o que Deus já fez antes mesmo de a próxima resposta chegar.",
+        "Quando colocamos nossos pedidos diante do Senhor, a promessa não é a ausência imediata de problemas, mas uma paz ativa que faz guarda na porta da nossa mente e do nosso coração."
+      ],
+      "practicalApplication": "Hoje à noite, antes de dormir, escreva ou diga a Deus uma preocupação específica que você decide entregar e agradeça por duas bênçãos concretas desta semana.",
+      "shortPrayer": "Senhor, entregamos diante de Ti tudo o que tem tirado o nosso descanso. Obrigado porque cuidas de nós. Guarda nossa mente e nosso coração com a Tua paz hoje. Amém."
+    },
+    {
+      "id": "ref-forca-pequenos-comecos",
+      "theme": "Fé",
+      "title": "Fidelidade nos pequenos passos de cada dia",
+      "duration": "5 min",
+      "reference": "Zacarias 4:10",
+      "verseText": "Quem despreza o dia das pequenas coisas? Os olhos do Senhor percorrem toda a terra.",
+      "message": [
+        "Vivemos cercados pela pressa por resultados imediatos, e isso muitas vezes nos desanima na caminhada cristã. Olhamos para o que ainda falta e esquecemos o valor dos passos simples dados com obediência.",
+        "Quando o povo reconstruía o templo em Jerusalém, o começo parecia modesto demais diante das lembranças do passado. Mas Deus lembrou a eles que Ele se alegra em ver o trabalho iniciado com fidelidade.",
+        "Na vida pessoal e na célula, Deus constrói grandes colheitas por meio de conversas sinceras, pequenas orações diárias e gestos constantes de amor."
+      ],
+      "practicalApplication": "Escolha um pequeno hábito espiritual simples para praticar nos próximos sete dias — como ler um salmo pela manhã ou enviar uma palavra de ânimo a alguém da célula.",
+      "shortPrayer": "Pai, ensina-nos a valorizar cada pequeno passo de obediência. Fortalece nossa fé para perseverar com alegria enquanto Tu constróis Tua obra em nós. Amém."
+    },
+    {
+      "id": "ref-palavra-edifica",
+      "theme": "Relacionamentos",
+      "title": "Palavras que levantam e curam o ambiente",
+      "duration": "5 min",
+      "reference": "Efésios 4:29",
+      "verseText": "Nenhuma palavra torpe saia da boca de vocês, mas apenas a que for útil para edificar os outros conforme a necessidade, para que conceda graça aos que a ouvem.",
+      "message": [
+        "Nossas palavras moldam o clima da nossa casa, do nosso trabalho e da nossa célula. Uma frase impensada pode fechar um coração por semanas, enquanto uma palavra cheia de graça pode restaurar o ânimo de alguém em segundos.",
+        "Paulo nos convida a passar o que vamos falar por um filtro simples: isso edifica? Isso atende à necessidade real de quem está ouvindo? Isso transmite graça?",
+        "Quando um pequeno grupo decide falar com verdade e gentileza, a célula se torna um refúgio raro em meio a um mundo cansado de críticas."
+      ],
+      "practicalApplication": "Nesta semana, procure intencionalmente elogiar ou encorajar pelo menos duas pessoas — uma da sua família e outra do seu trabalho ou célula.",
+      "shortPrayer": "Senhor, consagramos nossas palavras a Ti. Que a nossa boca seja instrumento de graça, verdade e consolo em todos os lugares por onde passarmos. Amém."
+    },
+    {
+      "id": "ref-gratidao-transforma",
+      "theme": "Gratidão",
+      "title": "Um coração grato enxerga o cuidado de Deus",
+      "duration": "5 min",
+      "reference": "1 Tessalonicenses 5:18",
+      "verseText": "Deem graças em todas as circunstâncias, pois esta é a vontade de Deus para vocês em Cristo Jesus.",
+      "message": [
+        "Repare na preposição escolhida pelas Escrituras: não somos chamados a dar graças por todo sofrimento, mas em todas as circunstâncias. A diferença é profunda.",
+        "Mesmo em dias nublados, a bondade de Deus permanece firme. A gratidão não nega a realidade das lutas, mas recusa deixar que a dificuldade apague a memória da presença de Deus.",
+        "Quando praticamos gratidão juntos na célula, nossa perspectiva muda: passamos a enxergar provisão, amizades e livramentos que antes passavam despercebidos."
+      ],
+      "practicalApplication": "Compartilhe em uma frase com alguém do grupo um motivo simples pelo qual você é grato a Deus hoje, mesmo em meio à rotina.",
+      "shortPrayer": "Obrigado, Senhor, porque Tua fidelidade não depende das circunstâncias. Abre nossos olhos para reconhecer o Teu cuidado diário sobre nós. Amém."
+    },
+    {
+      "id": "ref-proposito-servir",
+      "theme": "Propósito",
+      "title": "Servir com os dons que Deus já colocou em suas mãos",
+      "duration": "5 min",
+      "reference": "1 Pedro 4:10",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "message": [
+        "Muitos cristãos acreditam que precisam esperar condições extraordinárias para fazer diferença no Reino de Deus. Porém, Pedro lembra que cada pessoa já recebeu dons específicos para abençoar o próximo.",
+        "Às vezes esse dom aparece na hospitalidade de preparar um café, na escuta atenta de quem acolhe um visitante, na organização ou em uma oração intercessora silenciosa.",
+        "Quando cada membro da célula coloca o que tem à disposição com alegria, ninguém fica sobrecarregado e toda a comunidade experimenta a multiforme graça de Deus."
+      ],
+      "practicalApplication": "Identifique uma forma prática de servir à célula ou a um vizinho nesta semana usando uma habilidade que você já possui.",
+      "shortPrayer": "Deus, obrigado pelos dons que nos confiaste. Mostra-nos onde podemos servir com humildade e alegria para abençoar vidas ao nosso redor. Amém."
+    }
+  ],
+  "whatsappMessages": [
+    {
+      "id": "wpp-convite-semanal",
+      "category": "Convite",
+      "title": "Convite acolhedor para a célula da semana",
+      "whenToSend": "Enviar 2 dias antes do encontro",
+      "text": "Olá, pessoal! Que a paz de Cristo esteja com vocês. Passando para lembrar que nesta [DIA DA SEMANA], às [HORÁRIO], temos nossa célula na casa de [NOME DO ANFITRIÃO]. Vai ser um tempo muito especial de comunhão, Palavra e oração. Se puder, convide um amigo para estar conosco! Nos vemos lá!"
+    },
+    {
+      "id": "wpp-lembrete-dia",
+      "category": "Lembrete",
+      "title": "Lembrete rápido no dia do encontro",
+      "whenToSend": "Enviar na manhã ou início da tarde do dia da célula",
+      "text": "Bom dia, família da célula! Hoje é dia de nos encontrarmos. Às [HORÁRIO], já estaremos com as portas abertas em [ENDEREÇO/REFERÊNCIA]. Mesmo que a semana tenha sido corrida, venha do jeito que estiver — vai ser bom demais receber você e orarmos juntos. Até logo!"
+    },
+    {
+      "id": "wpp-acolhimento-visitante",
+      "category": "Acolhimento",
+      "title": "Boas-vindas para visitante no dia seguinte",
+      "whenToSend": "Enviar no privado no dia seguinte à visita",
+      "text": "Olá, [NOME]! Foi uma alegria enorme ter você conosco ontem na célula. Esperamos que você tenha se sentido em casa! Se houver qualquer pedido de oração nesta semana, pode contar comigo e com o grupo. As portas estarão sempre abertas para você!"
+    },
+    {
+      "id": "wpp-aniversario",
+      "category": "Aniversário",
+      "title": "Parabéns carinhoso para membro da célula",
+      "whenToSend": "Enviar pela manhã no dia do aniversário",
+      "text": "Feliz aniversário, [NOME]! Louvamos a Deus pela sua vida e pela alegria de caminharmos juntos na célula. Que este novo ano seja marcado pela paz de Cristo, saúde, sabedoria e muitas respostas de oração. Receba o carinho e o abraço de todo o nosso grupo!"
+    },
+    {
+      "id": "wpp-encorajamento",
+      "category": "Encorajamento",
+      "title": "Palavra breve de ânimo no meio da semana",
+      "whenToSend": "Enviar na segunda ou quarta-feira pela manhã",
+      "text": "Oi, pessoal! Passando só para desejar uma semana abençoada e cheia de força em Deus. Lembre-se hoje de Salmos 46:1: 'Deus é o nosso refúgio e a nossa fortaleza, auxílio sempre presente na adversidade.' Se alguém precisar de oração hoje, pode mandar aqui no grupo. Estamos juntos!"
+    }
+  ]
+}

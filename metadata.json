@@ -1,0 +1,6 @@
+{
+  "name": "Acervo do Líder de Célula",
+  "description": "Escolha. Abra. Aplique. Acervo completo de atividades, dinâmicas, roteiros e ferramentas práticas para líderes de células e pequenos grupos cristãos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
