@@ -8,6 +8,7 @@ import {
   Heart,
   Lightbulb,
   MessageCircle,
+  Sparkles,
   Users,
 } from 'lucide-react';
 import type { Activity, StoreProduct, UserPlanContext } from '../types/acervo';
@@ -16,7 +17,7 @@ import {
   copyTextToClipboard,
   formatActivityForShare,
 } from '../services/share';
-import { RecommendedProductCard } from '../components/RecommendedProductCard';
+import { ContentRecommendation } from '../components/ContentRecommendation';
 import { SafeImage } from '../components/SafeImage';
 
 interface ActivityDetailViewProps {
@@ -307,26 +308,24 @@ export function ActivityDetailView({
           </section>
         </div>
 
-        {/* ENRIQUEÇA ESTE ENCONTRO — Soft Gold (#F5E7CB) Strategic Monetization & Free Value Block */}
+        {/* ENRIQUEÇA ESTE ENCONTRO — Section 5 Design */}
         <section
           aria-labelledby="enriqueca-heading"
-          className="rounded-2xl bg-[#F5E7CB] border border-[#C6A36A] p-5 sm:p-6 space-y-5"
+          className="rounded-2xl bg-white border border-[#17251E]/10 p-5 sm:p-6 space-y-4"
         >
-          <div>
-            <p className="text-xs font-semibold text-[#183D30]">
-              Para levar sua célula ainda mais longe
-            </p>
+          <div className="flex items-center gap-2">
+            <Sparkles className="w-5 h-5 text-[#C6A36A] shrink-0" />
             <h2
               id="enriqueca-heading"
-              className="font-display text-xl font-extrabold text-[#102D23] mt-0.5"
+              className="font-display text-xl font-extrabold text-[#102D23]"
             >
               Enriqueça este encontro
             </h2>
           </div>
 
-          {/* Free Practical Suggestion */}
-          <div className="bg-white/85 rounded-xl p-4 border border-[#C6A36A]/45">
-            <p className="font-display text-xs font-bold text-[#287A50] mb-1">
+          {/* Free Practical Suggestion — Light Green Card */}
+          <div className="rounded-xl bg-[#DCEFE1] border border-[#287A50]/25 p-4 sm:p-5">
+            <p className="font-display text-xs font-bold uppercase tracking-wide text-[#183D30] mb-1.5">
               Sugestão prática gratuita
             </p>
             <p className="text-sm sm:text-[15px] text-[#17251E] leading-relaxed">
@@ -334,10 +333,9 @@ export function ActivityDetailView({
             </p>
           </div>
 
-          {/* Single Related Additional Product (rendered only when central display rule passes) */}
-          <RecommendedProductCard
-            productId={activity.recommendedProductId}
-            contextText={activity.recommendedProductContext}
+          {/* Single Related Complementary Product — Premium Dark Green Card */}
+          <ContentRecommendation
+            activity={activity}
             planContext={planContext}
             onSelectProduct={onSelectProduct}
           />

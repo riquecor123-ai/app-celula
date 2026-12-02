@@ -66,6 +66,7 @@ export interface Activity {
   freeEnrichmentTip: string;
   recommendedProductId: string | null;
   recommendedProductContext?: string;
+  recommendationEnabled?: boolean;
   published: boolean;
 }
 
