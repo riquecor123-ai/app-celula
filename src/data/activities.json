@@ -173,9 +173,10 @@
     "practicalApplication": "Observe uma característica pessoal mencionada hoje e pense em uma forma simples de usá-la para abençoar o grupo.",
     "leaderTip": "Apresente seu próprio exemplo primeiro.",
     "freeEnrichmentTip": "Relacione as características apresentadas a oportunidades de servir.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-06",
@@ -208,9 +209,10 @@
     "practicalApplication": "Anote ao menos um motivo de gratidão por dia durante os próximos sete dias.",
     "leaderTip": "Permita respostas anônimas.",
     "freeEnrichmentTip": "Proponha um diário de gratidão durante sete dias.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Estenda este momento inicial de partilha com uma jornada organizada de 30 dias de oração e reflexão bíblica."
   },
   {
     "id": "qg-07",
@@ -242,9 +244,10 @@
     "practicalApplication": "Pergunte com sinceridade a alguém próximo esta semana como está o seu coração e ouça com atenção.",
     "leaderTip": "Não interprete as cores pelo participante.",
     "freeEnrichmentTip": "Reserve um momento de oração voluntária em duplas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-08",
@@ -276,9 +279,10 @@
     "practicalApplication": "Coloque uma habilidade simples à disposição da célula ou de alguém que precise nesta semana.",
     "leaderTip": "Valorize habilidades simples, não apenas talentos extraordinários.",
     "freeEnrichmentTip": "Identifique oportunidades voluntárias de colaboração na célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-09",
@@ -380,9 +384,10 @@
     "practicalApplication": "Medite em Salmos 139 nesta semana agradecendo a Deus pela forma única como Ele criou você.",
     "leaderTip": "Evite comparações entre as pessoas.",
     "freeEnrichmentTip": "Proponha uma reflexão semanal sobre identidade e propósito.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-12",
@@ -555,9 +560,10 @@
     "practicalApplication": "Observe com mais sensibilidade o semblante das pessoas à sua volta e ofereça uma palavra gentil.",
     "leaderTip": "Não utilize situações humilhantes.",
     "freeEnrichmentTip": "Acrescente uma pergunta sobre como oferecer apoio aos outros.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-17",
@@ -589,9 +595,10 @@
     "practicalApplication": "Inicie uma conversa genuína nesta semana fazendo uma pergunta atenciosa a alguém do seu convívio.",
     "leaderTip": "Alterne perguntas para evitar repetição.",
     "freeEnrichmentTip": "Escolha perguntas ligadas à passagem bíblica da reunião.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-18",
@@ -658,9 +665,10 @@
     "practicalApplication": "Comece a manhã de amanhã agradecendo a Deus por um novo dia de misericórdia.",
     "leaderTip": "Não transforme dificuldades reais em motivo de piada.",
     "freeEnrichmentTip": "Proponha uma manchete sobre o que esperam aprender na célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-20",
@@ -692,9 +700,10 @@
     "practicalApplication": "Elogie sinceramente uma qualidade que você admira em alguém nesta semana.",
     "leaderTip": "Evite transformar a atividade em competição.",
     "freeEnrichmentTip": "Escolha uma qualidade para praticar coletivamente durante a semana.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-21",
@@ -796,9 +805,10 @@
     "practicalApplication": "Demonstre interesse genuíno por um gosto ou assunto diferente do seu ao conversar com alguém esta semana.",
     "leaderTip": "Ofereça uma versão sentada, levantando uma das mãos.",
     "freeEnrichmentTip": "Utilize perguntas relacionadas aos interesses do público da célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-24",
@@ -867,9 +877,10 @@
     "practicalApplication": "Anote os temas que mais geraram interesse hoje para sugerir ou preparar futuros encontros.",
     "leaderTip": "Mantenha o tempo equilibrado entre os assuntos.",
     "freeEnrichmentTip": "Utilize os interesses identificados para planejar reuniões futuras.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-26",
@@ -901,9 +912,10 @@
     "practicalApplication": "Envie uma mensagem curta de encorajamento no grupo da célula ao longo da semana.",
     "leaderTip": "Não ridicularize respostas.",
     "freeEnrichmentTip": "Envie uma pergunta semelhante no grupo de comunicação da célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-27",
@@ -1005,9 +1017,10 @@
     "practicalApplication": "Busque se expressar com clareza e gentileza na sua próxima conversa importante.",
     "leaderTip": "Escolha palavras acessíveis ao público.",
     "freeEnrichmentTip": "Utilize personagens ou objetos bíblicos em uma segunda rodada.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-30",
@@ -1147,9 +1160,10 @@
     "practicalApplication": "Anote o pedido ou expectativa de alguém do grupo e ore por essa pessoa antes do próximo encontro.",
     "leaderTip": "Respeite expectativas diferentes.",
     "freeEnrichmentTip": "Retome os pedidos na semana seguinte.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Estenda este momento inicial de partilha com uma jornada organizada de 30 dias de oração e reflexão bíblica."
   },
   {
     "id": "qg-34",
@@ -1323,9 +1337,10 @@
     "practicalApplication": "Deixe o celular de lado durante uma conversa importante nesta semana para ouvir com atenção total.",
     "leaderTip": "Ofereça temas leves.",
     "freeEnrichmentTip": "Pratique escuta ativa também nas perguntas da mensagem principal.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-39",
@@ -1428,9 +1443,10 @@
     "practicalApplication": "Substitua uma reclamação habitual nesta semana por uma palavra de encorajamento ou gratidão.",
     "leaderTip": "Evite conselhos pessoais não solicitados.",
     "freeEnrichmentTip": "Prepare um mural semanal de encorajamento.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-42",
@@ -1497,9 +1513,10 @@
     "practicalApplication": "Escolha uma virtude cristã mencionada hoje para praticar com intencionalidade durante a semana.",
     "leaderTip": "Permita ajuda coletiva para quem esquecer os itens.",
     "freeEnrichmentTip": "Faça uma rodada com virtudes cristãs.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-44",
@@ -1601,9 +1618,10 @@
     "practicalApplication": "Agradeça a Deus em oração por uma lição que Ele tem ensinado a você na fase atual.",
     "leaderTip": "Mantenha a comparação como ilustração, sem interpretações rígidas.",
     "freeEnrichmentTip": "Organize uma sequência de reflexões sobre amadurecimento espiritual.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-47",
@@ -1707,9 +1725,10 @@
     "practicalApplication": "Escolha uma das palavras do acróstico criado hoje para praticar nos relacionamentos da semana.",
     "leaderTip": "Aceite diferentes sugestões sem competição.",
     "freeEnrichmentTip": "Transforme os valores escolhidos em lembretes para os próximos encontros.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-50",
@@ -1741,9 +1760,10 @@
     "practicalApplication": "Realize de forma discreta e voluntária o gesto de bondade escolhido durante esta semana.",
     "leaderTip": "Não transforme a atividade em obrigação pública.",
     "freeEnrichmentTip": "Organize uma ação de solidariedade compatível com os recursos do grupo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-51",
@@ -1775,9 +1795,10 @@
     "practicalApplication": "Use um recurso simples que você já possui — tempo, atenção ou habilidade — para ajudar alguém esta semana.",
     "leaderTip": "Evite objetos perigosos ou sugestões inadequadas.",
     "freeEnrichmentTip": "Prepare uma dinâmica futura utilizando materiais acessíveis.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-52",
@@ -1810,9 +1831,10 @@
     "practicalApplication": "Pratique conscientemente uma das três atitudes escolhidas hoje nos seus relacionamentos da célula.",
     "leaderTip": "Não utilize a atividade para expor conflitos pessoais.",
     "freeEnrichmentTip": "Retome as atitudes escolhidas após algumas semanas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-53",
@@ -1845,9 +1867,10 @@
     "practicalApplication": "Converse após o encontro com alguém que compartilhou o mesmo interesse que você.",
     "leaderTip": "Permita sugerir novos temas.",
     "freeEnrichmentTip": "Utilize os interesses identificados para planejar encontros temáticos.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-54",
@@ -1914,9 +1937,10 @@
     "practicalApplication": "Envie uma mensagem ou faça um agradecimento pessoal a alguém que ajudou você recentemente.",
     "leaderTip": "Evite deixar alguém constrangido por não receber agradecimentos.",
     "freeEnrichmentTip": "Proponha um gesto particular de agradecimento durante a semana.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Estenda este momento inicial de partilha com uma jornada organizada de 30 dias de oração e reflexão bíblica."
   },
   {
     "id": "qg-56",
@@ -1984,9 +2008,10 @@
     "practicalApplication": "Separe um momento de leitura bíblica nesta semana focado em fortalecer suas raízes na fé.",
     "leaderTip": "Não interprete desenhos ou sentimentos sem autorização.",
     "freeEnrichmentTip": "Proponha uma sequência de leituras bíblicas sobre amadurecimento espiritual.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme os primeiros momentos da célula em oportunidades de fortalecer relacionamentos e desenvolver uma comunidade mais participativa."
   },
   {
     "id": "qg-58",
@@ -2126,9 +2151,10 @@
     "practicalApplication": "Converse por cinco minutos após o encerramento com alguém da célula com quem você menos costuma dialogar.",
     "leaderTip": "Se o grupo for grande, garanta que o rolo chegue primeiro aos visitantes ou mais quietos para que ninguém fique por último se sentindo esquecido.",
     "freeEnrichmentTip": "Ao final, corte um pequeno pedaço do barbante para cada participante levar na carteira ou na Bíblia durante a semana como lembrete de orar pela unidade da célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-02",
@@ -2162,9 +2188,10 @@
     "practicalApplication": "Envie uma mensagem curta amanhã agradecendo a uma das pessoas com quem você conversou hoje na dupla.",
     "leaderTip": "Avise quando faltar 1 minuto para que ambos os integrantes da dupla tenham tempo equilibrado de fala.",
     "freeEnrichmentTip": "Se houver casais na célula, proponha gentilmente que formem duplas com outras pessoas nesta atividade para ampliar as amizades no grupo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-03",
@@ -2352,9 +2379,10 @@
     "practicalApplication": "Enviar uma mensagem de incentivo à dupla, mediante consentimento.",
     "leaderTip": "Não obrigue ninguém a compartilhar contatos ou informações pessoais.",
     "freeEnrichmentTip": "Sugira uma breve leitura bíblica que as duplas possam refletir durante a semana.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-08",
@@ -2505,9 +2533,10 @@
     "practicalApplication": "Colaborar voluntariamente com uma das atividades selecionadas.",
     "leaderTip": "Não prometa executar todas as sugestões.",
     "freeEnrichmentTip": "Utilize o planejador anual do próprio aplicativo para organizar as ideias escolhidas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-12",
@@ -2660,9 +2689,10 @@
     "practicalApplication": "Escolher uma atitude concreta relacionada a um dos valores.",
     "leaderTip": "Não utilize a atividade para apontar falhas individuais.",
     "freeEnrichmentTip": "Organize uma sequência de reuniões sobre os valores identificados.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-16",
@@ -2772,9 +2802,10 @@
     "practicalApplication": "Colocar em ação a atitude escolhida.",
     "leaderTip": "Não cobre relatos públicos de cumprimento.",
     "freeEnrichmentTip": "Transforme as atitudes em temas de pequenas reflexões durante a semana.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-19",
@@ -2808,9 +2839,10 @@
     "practicalApplication": "Oferecer ajuda voluntária em uma habilidade que alguém deseja aprender.",
     "leaderTip": "Selecione demonstrações seguras e adequadas ao ambiente.",
     "freeEnrichmentTip": "Incentive membros interessados a preparar pequenas participações nos próximos encontros.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-20",
@@ -2845,9 +2877,10 @@
     "practicalApplication": "Oferecer ajuda respeitosa a alguém que precise, dentro das possibilidades pessoais.",
     "leaderTip": "Não exponha histórias de terceiros sem autorização.",
     "freeEnrichmentTip": "Planeje uma ação comunitária baseada nas necessidades reais identificadas pelo grupo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-21",
@@ -2918,9 +2951,10 @@
     "practicalApplication": "Apresentar brevemente o funcionamento do encontro sempre que houver novos participantes.",
     "leaderTip": "Não transforme visitantes presentes em exemplos públicos.",
     "freeEnrichmentTip": "Produza uma mensagem curta de boas-vindas utilizando o bônus de WhatsApp.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-23",
@@ -2955,9 +2989,10 @@
     "practicalApplication": "Escolher uma atitude que contribua para a missão coletiva.",
     "leaderTip": "Não imponha metas de crescimento numérico aos participantes.",
     "freeEnrichmentTip": "Revise periodicamente se as práticas da célula correspondem aos propósitos identificados.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-24",
@@ -2991,9 +3026,10 @@
     "practicalApplication": "Buscar compreender a perspectiva de alguém antes de responder.",
     "leaderTip": "Utilize imagens neutras e evite temas potencialmente conflituosos.",
     "freeEnrichmentTip": "Aplique a mesma prática durante uma discussão bíblica, incentivando contribuições respeitosas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-25",
@@ -3029,9 +3065,10 @@
     "practicalApplication": "Orar pelo pedido recebido durante a semana.",
     "leaderTip": "Não recolha informações sensíveis nem obrigue a exposição de pedidos pessoais.",
     "freeEnrichmentTip": "Organize uma jornada voluntária de oração com temas coletivos.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça os vínculos espirituais da célula com uma jornada organizada de 30 dias de oração, leituras bíblicas e intercessão."
   },
   {
     "id": "int-26",
@@ -3107,9 +3144,10 @@
     "practicalApplication": "Oferecer uma ajuda concreta, perguntando antes se ela é desejada.",
     "leaderTip": "Não atribua aos membros responsabilidades que exigem acompanhamento profissional.",
     "freeEnrichmentTip": "Estabeleça formas voluntárias de acompanhamento de participantes ausentes.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-28",
@@ -3262,9 +3300,10 @@
     "practicalApplication": "Colaborar com uma atividade futura sugerida pelo grupo.",
     "leaderTip": "Inclua pessoas novas e evite transformar a atividade em uma celebração exclusiva dos membros antigos.",
     "freeEnrichmentTip": "Organize um encontro especial de gratidão pela trajetória do grupo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-32",
@@ -3377,9 +3416,10 @@
     "practicalApplication": "Colaborar com a melhoria escolhida.",
     "leaderTip": "Trate questões pessoais ou delicadas em ambiente privado e apropriado.",
     "freeEnrichmentTip": "Mantenha uma rotina periódica de escuta e revisão das atividades.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça os vínculos espirituais da célula com uma jornada organizada de 30 dias de oração, leituras bíblicas e intercessão."
   },
   {
     "id": "int-35",
@@ -3494,9 +3534,10 @@
     "practicalApplication": "Escolher uma atitude de atenção ou cuidado para praticar em casa.",
     "leaderTip": "Não suponha que todos possuem relações familiares harmoniosas ou a mesma estrutura familiar.",
     "freeEnrichmentTip": "Organize uma reunião opcional voltada à convivência familiar.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Amplie os resultados desta atividade com ferramentas para fortalecer equipes, distribuir responsabilidades e desenvolver novos colaboradores."
   },
   {
     "id": "int-38",
@@ -3647,9 +3688,10 @@
     "practicalApplication": "Separe um momento intencional de leveza e conversa sem telas com sua família ou amigos nesta semana.",
     "leaderTip": "Evite forçar pessoas muito tímidas a fazerem mímica; permita que quem preferir participe adivinhando junto com a equipe.",
     "freeEnrichmentTip": "Inclua duas situações internas bem-humoradas e respeitosas da própria célula (como o pão de queijo famoso do anfitrião) para gerar identificação imediata.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-02",
@@ -3683,9 +3725,10 @@
     "practicalApplication": "Conte a alguém da sua família nesta semana uma memória antiga que traz gratidão ao seu coração.",
     "leaderTip": "Peça que mantenham a brincadeira leve e positiva, evitando assuntos constrangedores ou sensíveis.",
     "freeEnrichmentTip": "Se o grupo já se conhece há bastante tempo, desafie os participantes a escolherem fatos verdadeiros de infância — quase sempre surpreendem todos!",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-03",
@@ -3721,9 +3764,10 @@
     "practicalApplication": "Experimentar uma nova habilidade durante a semana, sem exigir perfeição.",
     "leaderTip": "Não compare habilidades artísticas. Adapte o exercício para pessoas com limitações motoras.",
     "freeEnrichmentTip": "Organize uma exposição descontraída dos desenhos, permitindo que cada pessoa escolha um título para sua criação.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-04",
@@ -3758,9 +3802,10 @@
     "practicalApplication": "Valorizar diferentes formas de participação nos encontros.",
     "leaderTip": "Mantenha o volume confortável e ofereça alternativas silenciosas para pessoas sensíveis ao barulho.",
     "freeEnrichmentTip": "Experimente acompanhar uma canção cristã conhecida pelo grupo com os ritmos criados.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-05",
@@ -3795,9 +3840,10 @@
     "practicalApplication": "Buscar uma maneira criativa de contribuir com o próximo encontro.",
     "leaderTip": "Mantenha o humor direcionado aos objetos, nunca às características pessoais dos participantes.",
     "freeEnrichmentTip": "Peça que os grupos criem uma pequena exposição temática utilizando objetos que simbolizem valores cristãos.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-06",
@@ -3832,9 +3878,10 @@
     "practicalApplication": "Buscar compreender o contexto antes de interpretar uma fala.",
     "leaderTip": "Escolha expressões conhecidas e apropriadas ao público.",
     "freeEnrichmentTip": "Apresente uma metáfora bíblica simples e converse sobre seu significado dentro da passagem.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-07",
@@ -3911,9 +3958,10 @@
     "practicalApplication": "Confirmar informações importantes diretamente com a fonte.",
     "leaderTip": "Utilize frases leves e sem referências depreciativas a pessoas.",
     "freeEnrichmentTip": "Faça uma segunda rodada com símbolos de histórias bíblicas conhecidas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-09",
@@ -3987,9 +4035,10 @@
     "practicalApplication": "Reservar momentos de escuta atenta durante as conversas da semana.",
     "leaderTip": "Evite sons altos ou repentinos e ofereça pistas visuais quando necessário.",
     "freeEnrichmentTip": "Utilize sons relacionados a elementos de uma narrativa bíblica para introduzir o estudo do dia.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-11",
@@ -4023,9 +4072,10 @@
     "practicalApplication": "Criar uma pequena mensagem de incentivo para alguém.",
     "leaderTip": "Não elimine participantes que tenham dificuldade para encontrar palavras.",
     "freeEnrichmentTip": "Construa coletivamente um pequeno poema sobre gratidão.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-12",
@@ -4060,9 +4110,10 @@
     "practicalApplication": "Observar um objeto cotidiano e relacioná-lo a um aprendizado positivo.",
     "leaderTip": "Mantenha a participação voluntária e não utilize objetos pessoais sem autorização.",
     "freeEnrichmentTip": "Escolha um objeto como ilustração para a mensagem bíblica da reunião.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-13",
@@ -4099,9 +4150,10 @@
     "practicalApplication": "Registrar três acontecimentos pelos quais deseja agradecer.",
     "leaderTip": "Adapte a quantidade de objetos conforme a faixa etária e não transforme dificuldades de memória em motivo de piada.",
     "freeEnrichmentTip": "Substitua alguns objetos por símbolos de histórias bíblicas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-14",
@@ -4136,9 +4188,10 @@
     "practicalApplication": "Lidar com pequenos contratempos da semana com mais paciência.",
     "leaderTip": "Não permita imitações depreciativas de participantes ou grupos sociais.",
     "freeEnrichmentTip": "Organize uma apresentação criativa sobre atitudes de bondade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-15",
@@ -4173,9 +4226,10 @@
     "practicalApplication": "Cultivar momentos saudáveis de lazer com outras pessoas.",
     "leaderTip": "Não exija posições difíceis e ofereça uma versão totalmente sentada.",
     "freeEnrichmentTip": "Prepare rodadas temáticas sobre profissões e formas de serviço.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-16",
@@ -4211,9 +4265,10 @@
     "practicalApplication": "Valorizar o esforço de alguém sem exigir resultados perfeitos.",
     "leaderTip": "Permita que os participantes mantenham os olhos abertos e não compare a qualidade dos desenhos.",
     "freeEnrichmentTip": "Crie uma pequena galeria coletiva com títulos positivos para os desenhos.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-17",
@@ -4248,9 +4303,10 @@
     "practicalApplication": "Procurar uma solução simples para uma dificuldade cotidiana.",
     "leaderTip": "Mantenha as sugestões no campo da imaginação e evite propostas fisicamente perigosas.",
     "freeEnrichmentTip": "Apresente um desafio de organização fictícia para as equipes resolverem utilizando recursos limitados.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-18",
@@ -4285,9 +4341,10 @@
     "practicalApplication": "Desenvolver o hábito de observar e ouvir antes de agir.",
     "leaderTip": "Adapte os movimentos para diferentes capacidades físicas e evite ritmos excessivamente rápidos.",
     "freeEnrichmentTip": "Utilize a sequência como abertura recreativa de um futuro encontro.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-19",
@@ -4322,9 +4379,10 @@
     "practicalApplication": "Compartilhar mensagens positivas e respeitosas durante a semana.",
     "leaderTip": "Não utilize fotografias dos participantes sem consentimento.",
     "freeEnrichmentTip": "Transforme uma imagem ilustrativa em uma mensagem visual sobre amizade ou comunhão.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-20",
@@ -4397,9 +4455,10 @@
     "practicalApplication": "Reaproveitar um material disponível em uma atividade positiva.",
     "leaderTip": "Evite competição artística e ofereça ajuda quando solicitada.",
     "freeEnrichmentTip": "Crie esculturas que simbolizem elementos da natureza mencionados em passagens bíblicas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-22",
@@ -4434,9 +4493,10 @@
     "practicalApplication": "Buscar informações suficientes antes de tomar uma decisão.",
     "leaderTip": "Escolha respostas claras e aceite alternativas quando também corresponderem às pistas.",
     "freeEnrichmentTip": "Prepare enigmas sobre personagens bíblicos para introduzir o estudo da semana.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-23",
@@ -4511,9 +4571,10 @@
     "practicalApplication": "Encorajar uma pessoa que esteja aprendendo algo novo.",
     "leaderTip": "Utilize peças grandes quando houver crianças e mantenha os materiais longe da boca.",
     "freeEnrichmentTip": "Proponha uma rodada cooperativa em que todos contribuam para alcançar uma pontuação coletiva.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-25",
@@ -4626,9 +4687,10 @@
     "practicalApplication": "Praticar uma ação de bondade durante a semana.",
     "leaderTip": "Não direcione a lanterna aos olhos e não deixe o ambiente completamente escuro.",
     "freeEnrichmentTip": "Utilize sombras para representar elementos de uma história bíblica, explicando seu significado.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-28",
@@ -4701,9 +4763,10 @@
     "practicalApplication": "Separar um momento da semana para agradecer por algo cotidiano.",
     "leaderTip": "Não apresente as datas inventadas como celebrações oficiais ou religiosas obrigatórias.",
     "freeEnrichmentTip": "Prepare um encontro especial de gratidão inspirado nas sugestões do grupo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-30",
@@ -4738,9 +4801,10 @@
     "practicalApplication": "Organizar previamente as informações importantes de uma mensagem.",
     "leaderTip": "Não utilize frases muito longas nem constranja pessoas com dificuldades de leitura.",
     "freeEnrichmentTip": "Trabalhe com frases originais que resumam o ensinamento bíblico do dia.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-31",
@@ -4777,9 +4841,10 @@
     "practicalApplication": "Dedicar atenção a uma decisão que precisa ser tomada com calma.",
     "leaderTip": "Mantenha a atividade sobre a mesa e utilize bolas de papel grandes e leves.",
     "freeEnrichmentTip": "Utilize o circuito como ilustração de escolhas e direções na vida cristã.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-32",
@@ -4814,9 +4879,10 @@
     "practicalApplication": "Evitar julgamentos baseados em informações incompletas.",
     "leaderTip": "Utilize imagens nítidas, apropriadas e livres de conteúdo constrangedor.",
     "freeEnrichmentTip": "Aplique o mesmo princípio à leitura de uma passagem bíblica, observando os versículos anteriores e posteriores.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-33",
@@ -4851,9 +4917,10 @@
     "practicalApplication": "Observar e reproduzir uma atitude de bondade no cotidiano.",
     "leaderTip": "Mantenha os movimentos confortáveis, sem contato físico obrigatório.",
     "freeEnrichmentTip": "Utilize a atividade para introduzir uma reflexão sobre exemplos positivos de comportamento.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-34",
@@ -4890,9 +4957,10 @@
     "practicalApplication": "Demonstrar interesse por uma ideia diferente da sua.",
     "leaderTip": "Ajuste o tempo conforme as necessidades dos participantes e não avalie habilidade artística.",
     "freeEnrichmentTip": "Proponha uma rodada com elementos mencionados em uma narrativa bíblica.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-35",
@@ -4964,9 +5032,10 @@
     "practicalApplication": "Substituir uma reação impaciente por uma atitude respeitosa.",
     "leaderTip": "Não utilize características pessoais dos participantes como exemplos negativos.",
     "freeEnrichmentTip": "Transforme os pares de conceitos em reflexões sobre atitudes cristãs.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-37",
@@ -5001,9 +5070,10 @@
     "practicalApplication": "Organizar três prioridades importantes para a semana.",
     "leaderTip": "Evite perguntas ambíguas ou transforme-as em oportunidades de discussão, sem penalizar respostas razoáveis.",
     "freeEnrichmentTip": "Organize acontecimentos de uma história bíblica na sequência apresentada pelo texto.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "desc-38",
@@ -5122,9 +5192,10 @@
     "practicalApplication": "Incentivar uma pessoa a contribuir com uma habilidade que ela aprecia.",
     "leaderTip": "Mantenha todas as estações opcionais e valorize igualmente cada forma de participação.",
     "freeEnrichmentTip": "Organize futuramente um encontro recreativo temático, utilizando atividades variadas do acervo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aproveite o clima descontraído e participativo da célula com ferramentas práticas para organizar o grupo e desenvolver colaboradores."
   },
   {
     "id": "bib-01",
@@ -7932,9 +8003,10 @@
     "practicalApplication": "Bloqueie na agenda um horário fixo de 15 minutos em três dias desta semana dedicado exclusivamente à área que precisa de cuidado.",
     "leaderTip": "Deixe claro que ninguém precisa revelar suas notas. O objetivo não é comparação, mas encorajamento mútuo.",
     "freeEnrichmentTip": "Combine com o grupo de fazer esse mesmo termômetro novamente no fim do semestre para celebrar os avanços que Deus construiu.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Cultive uma rotina regular de oração e reflexão bíblica por meio de uma programação espiritual organizada de 30 dias."
   },
   {
     "id": "ref-03",
@@ -7970,9 +8042,10 @@
     "practicalApplication": "Observar uma situação cotidiana considerando tanto suas dificuldades quanto seus aspectos positivos.",
     "leaderTip": "Não obrigue ninguém a encontrar aspectos positivos em experiências traumáticas.",
     "freeEnrichmentTip": "Proponha uma leitura complementar de Filipenses 4:4–9.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-04",
@@ -8048,9 +8121,10 @@
     "practicalApplication": "Demonstrar atenção a alguém que normalmente recebe pouca oportunidade de participação.",
     "leaderTip": "Não utilize a cadeira para representar um participante ausente específico.",
     "freeEnrichmentTip": "Revise a acessibilidade física, a linguagem e as práticas de recepção utilizadas pela célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-06",
@@ -8125,9 +8199,10 @@
     "practicalApplication": "Dedicar atenção integral a uma atividade ou conversa importante.",
     "leaderTip": "Não apresente a ansiedade como falha espiritual ou desconsidere a necessidade de acompanhamento profissional.",
     "freeEnrichmentTip": "Realize uma reflexão complementar sobre confiança e cuidado cotidiano.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-08",
@@ -8163,9 +8238,10 @@
     "practicalApplication": "Buscar informações antes de formular uma opinião sobre alguém.",
     "leaderTip": "Não utilize a passagem para impedir denúncias ou desconsiderar situações de abuso.",
     "freeEnrichmentTip": "Desenvolva uma conversa sobre escuta, empatia e resolução saudável de conflitos.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-09",
@@ -8202,9 +8278,10 @@
     "practicalApplication": "Permitir-se aprender uma habilidade sem exigir resultados imediatos.",
     "leaderTip": "Não romantize sofrimento ou desestimule a busca por ajuda.",
     "freeEnrichmentTip": "Aprofunde o tema da graça através da leitura de Romanos 8:1–4.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-10",
@@ -8318,9 +8395,10 @@
     "practicalApplication": "Utilizar uma comunicação clara e gentil em uma conversa importante.",
     "leaderTip": "Explique que gentileza não significa deixar de estabelecer limites.",
     "freeEnrichmentTip": "Organize uma prática de comunicação respeitosa entre pessoas que exercem funções de liderança.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-13",
@@ -8356,9 +8434,10 @@
     "practicalApplication": "Reconhecer uma fonte de apoio presente em sua vida.",
     "leaderTip": "Não utilize a gratidão como obrigação emocional.",
     "freeEnrichmentTip": "Reserve um momento para reconhecer pessoas e atitudes que contribuíram positivamente para a comunidade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Cultive uma rotina regular de oração e reflexão bíblica por meio de uma programação espiritual organizada de 30 dias."
   },
   {
     "id": "ref-14",
@@ -8394,9 +8473,10 @@
     "practicalApplication": "Solicitar apoio apropriado em uma responsabilidade que esteja difícil de administrar sozinho.",
     "leaderTip": "Não pressione os participantes a revelar dificuldades particulares.",
     "freeEnrichmentTip": "Revise a divisão de responsabilidades da célula para identificar possíveis sobrecargas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-15",
@@ -8433,9 +8513,10 @@
     "practicalApplication": "Refletir sobre uma maneira saudável de lidar com um desentendimento cotidiano, quando isso for apropriado.",
     "leaderTip": "Não pressione ninguém a perdoar imediatamente, retomar relacionamentos abusivos ou abandonar medidas de proteção.",
     "freeEnrichmentTip": "Aprofunde o estudo sobre perdão, justiça e responsabilidade com outras passagens bíblicas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-16",
@@ -8471,9 +8552,10 @@
     "practicalApplication": "Praticar uma ação de bondade sem buscar reconhecimento.",
     "leaderTip": "Não desvalorize necessidades físicas ou materiais legítimas.",
     "freeEnrichmentTip": "Desenvolva uma reflexão sobre serviço discreto a partir de Mateus 6:1–4.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-17",
@@ -8508,9 +8590,10 @@
     "practicalApplication": "Reconhecer com tranquilidade quando não possui informações suficientes sobre determinado assunto.",
     "leaderTip": "Não utilize o sofrimento de Jó para oferecer explicações simplistas sobre tragédias pessoais.",
     "freeEnrichmentTip": "Organize uma leitura coletiva de trechos selecionados do livro de Jó.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Cultive uma rotina regular de oração e reflexão bíblica por meio de uma programação espiritual organizada de 30 dias."
   },
   {
     "id": "ref-18",
@@ -8545,9 +8628,10 @@
     "practicalApplication": "Reconhecer sinceramente uma conquista ou progresso de alguém.",
     "leaderTip": "Não exija que participantes demonstrem sentimentos que não possuem.",
     "freeEnrichmentTip": "Organize uma conversa sobre contentamento, amizade e reconhecimento mútuo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-19",
@@ -8620,9 +8704,10 @@
     "practicalApplication": "Fazer uma pergunta esclarecedora antes de oferecer um conselho.",
     "leaderTip": "Não incentive interpretações psicológicas ou espirituais sem fundamento.",
     "freeEnrichmentTip": "Desenvolva uma conversa sobre escuta responsável nas atividades de acompanhamento dos membros.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-21",
@@ -8657,9 +8742,10 @@
     "practicalApplication": "Avaliar a própria disponibilidade antes de assumir um novo compromisso.",
     "leaderTip": "Respeite recusas dos participantes e não associe limites pessoais à falta de fé.",
     "freeEnrichmentTip": "Revise as expectativas de participação e serviço dentro da célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-22",
@@ -8695,9 +8781,10 @@
     "practicalApplication": "Realizar uma ação discreta de bondade.",
     "leaderTip": "Não utilize a atividade para julgar as motivações de outras pessoas.",
     "freeEnrichmentTip": "Organize uma iniciativa solidária que preserve a privacidade dos beneficiados.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-23",
@@ -8771,9 +8858,10 @@
     "practicalApplication": "Corrigir uma falha cotidiana de maneira responsável, quando necessário.",
     "leaderTip": "Não transforme a atividade em confissão pública obrigatória.",
     "freeEnrichmentTip": "Desenvolva uma reflexão sobre humildade e responsabilidade na liderança cristã.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-25",
@@ -8809,9 +8897,10 @@
     "practicalApplication": "Avaliar uma decisão de consumo considerando necessidades e prioridades reais.",
     "leaderTip": "Não solicite informações financeiras pessoais nem minimize situações de pobreza.",
     "freeEnrichmentTip": "Organize um estudo complementar sobre simplicidade, generosidade e responsabilidade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-26",
@@ -8846,9 +8935,10 @@
     "practicalApplication": "Dedicar alguns minutos de atenção genuína a alguém.",
     "leaderTip": "Não interprete limitações físicas como falta de fé nem prometa cura.",
     "freeEnrichmentTip": "Estabeleça momentos de convivência sem distrações durante os encontros.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-27",
@@ -8884,9 +8974,10 @@
     "practicalApplication": "Expressar uma opinião divergente de maneira clara e respeitosa.",
     "leaderTip": "Não associe mansidão à submissão diante de violência ou injustiça.",
     "freeEnrichmentTip": "Aprofunde o tema da autoridade exercida com humildade e respeito.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-28",
@@ -8922,9 +9013,10 @@
     "practicalApplication": "Reduzir uma fonte de distração e dedicar parte desse tempo a uma leitura significativa.",
     "leaderTip": "Não transforme a atividade em fiscalização dos hábitos digitais dos participantes.",
     "freeEnrichmentTip": "Proponha uma rotina voluntária de substituição de alguns minutos de distração por reflexão bíblica.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "ref-29",
@@ -8961,9 +9053,10 @@
     "practicalApplication": "Reconsiderar uma impressão antiga sobre alguém, quando houver informações novas e condições apropriadas.",
     "leaderTip": "Não especule sobre acontecimentos que a Bíblia não descreve nem pressione participantes a restabelecer relações inseguras.",
     "freeEnrichmentTip": "Desenvolva uma reflexão sobre acompanhamento e amadurecimento de novos colaboradores.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Cultive uma rotina regular de oração e reflexão bíblica por meio de uma programação espiritual organizada de 30 dias."
   },
   {
     "id": "ref-30",
@@ -9001,9 +9094,10 @@
     "practicalApplication": "Escolher uma das perguntas para revisitar durante a semana.",
     "leaderTip": "Não utilize as respostas para medir a espiritualidade dos participantes.",
     "freeEnrichmentTip": "Organize uma série de três reuniões abordando justiça, misericórdia e humildade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Transforme o tema desta reflexão em uma mensagem bíblica mais aprofundada para um futuro encontro da sua célula."
   },
   {
     "id": "com-01",
@@ -9037,9 +9131,10 @@
     "practicalApplication": "No meio da semana, envie uma mensagem rápida para a pessoa por quem você orou hoje perguntando como ela está.",
     "leaderTip": "Se alguém se sentir tímido para orar em voz alta, combine discretamente que pode fazer uma oração silenciosa e encerrar dizendo 'em nome de Jesus, amém'.",
     "freeEnrichmentTip": "Crie uma lista simples de pedidos respondidos no caderno da célula e leia os testemunhos no final do mês — isso edifica tremendamente a fé do grupo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a vida devocional e a intercessão da célula com uma jornada organizada de 30 dias de oração e leitura bíblica."
   },
   {
     "id": "com-02",
@@ -9073,9 +9168,10 @@
     "practicalApplication": "Pratique hospitalidade simples nesta semana: ofereça um café, um lanche ou um tempo sem pressa a alguém que precisa de companhia.",
     "leaderTip": "Reforce sempre que o valor está na comunhão e não na sofisticação da comida — lanches simples evitam sobrecarregar os anfitriões.",
     "freeEnrichmentTip": "Organize uma pequena escala voluntária de lanche para as próximas semanas, dividindo itens simples entre duas ou três pessoas por encontro.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a vida devocional e a intercessão da célula com uma jornada organizada de 30 dias de oração e leitura bíblica."
   },
   {
     "id": "com-03",
@@ -9113,9 +9209,10 @@
     "practicalApplication": "Convidar alguém da célula para um momento simples de convivência durante a semana, respeitando sua disponibilidade.",
     "leaderTip": "Não exija contribuições financeiras ou alimentos. Considere alergias, restrições alimentares e condições individuais.",
     "freeEnrichmentTip": "Estabeleça um momento mensal de convivência, alternando ambientes e formatos acessíveis.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a convivência e a participação dos membros com ferramentas práticas para organizar e desenvolver sua comunidade cristã."
   },
   {
     "id": "com-04",
@@ -9233,9 +9330,10 @@
     "practicalApplication": "Praticar hospitalidade de uma maneira compatível com os próprios recursos.",
     "leaderTip": "Evite constranger pessoas que não possam contribuir com alimentos ou despesas.",
     "freeEnrichmentTip": "Alterne refeições coletivas com momentos gratuitos de convivência, como encontros em praças ou espaços comunitários.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a convivência e a participação dos membros com ferramentas práticas para organizar e desenvolver sua comunidade cristã."
   },
   {
     "id": "com-07",
@@ -9312,9 +9410,10 @@
     "practicalApplication": "Iniciar uma conversa acolhedora com alguém durante a semana.",
     "leaderTip": "Não estabeleça metas obrigatórias de mensagens ou contatos entre os membros.",
     "freeEnrichmentTip": "Compartilhe uma reflexão bíblica semanal no grupo de comunicação, sem exigir respostas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a convivência e a participação dos membros com ferramentas práticas para organizar e desenvolver sua comunidade cristã."
   },
   {
     "id": "com-09",
@@ -9391,9 +9490,10 @@
     "practicalApplication": "Disponibilizar-se para ouvir alguém que deseje conversar.",
     "leaderTip": "Não solicite relatos traumáticos e não apresente a comunhão como substituta de acompanhamento profissional.",
     "freeEnrichmentTip": "Prepare uma lista de formas de apoio voluntário que possam ser oferecidas quando alguém solicitar ajuda.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a convivência e a participação dos membros com ferramentas práticas para organizar e desenvolver sua comunidade cristã."
   },
   {
     "id": "com-11",
@@ -9903,9 +10003,10 @@
     "practicalApplication": "Acolher uma pessoa que retornar aos encontros sem pressioná-la a explicar sua ausência.",
     "leaderTip": "Respeite decisões de afastamento e não utilize mensagens insistentes ou constrangedoras.",
     "freeEnrichmentTip": "Prepare mensagens acolhedoras utilizando o bônus de mensagens para WhatsApp já disponível no aplicativo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Fortaleça a convivência e a participação dos membros com ferramentas práticas para organizar e desenvolver sua comunidade cristã."
   },
   {
     "id": "com-24",
@@ -10185,9 +10286,10 @@
     "practicalApplication": "Dedicar paciência ao aprendizado ou ensino de uma habilidade.",
     "leaderTip": "Utilize papel flexível e permita adaptações para participantes com limitações motoras.",
     "freeEnrichmentTip": "Proponha novos desafios de dobradura com níveis progressivos de dificuldade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-06",
@@ -10269,9 +10371,10 @@
     "practicalApplication": "Avaliar os passos necessários antes de iniciar uma tarefa importante.",
     "leaderTip": "Teste previamente todos os labirintos para garantir que exista uma solução.",
     "freeEnrichmentTip": "Utilize os pontos obrigatórios do labirinto para representar etapas de um objetivo coletivo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-08",
@@ -10427,9 +10530,10 @@
     "practicalApplication": "Buscar uma solução alternativa para uma dificuldade cotidiana.",
     "leaderTip": "Utilize palitos de madeira arredondados e permita colaboração entre as duplas.",
     "freeEnrichmentTip": "Introduza novos desafios envolvendo triângulos e figuras geométricas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-12",
@@ -10507,9 +10611,10 @@
     "practicalApplication": "Planejar uma atividade simples utilizando materiais que já estão disponíveis.",
     "leaderTip": "Trabalhe exclusivamente com recursos fictícios, sem solicitar contribuições reais.",
     "freeEnrichmentTip": "Utilize o planejador anual do aplicativo para organizar atividades de baixo custo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-14",
@@ -10630,9 +10735,10 @@
     "practicalApplication": "Reunir informações suficientes antes de resolver um problema.",
     "leaderTip": "Escreva as pistas em um local visível para facilitar a consulta.",
     "freeEnrichmentTip": "Prepare desafios semelhantes envolvendo funções e situações fictícias da célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-17",
@@ -10748,9 +10854,10 @@
     "practicalApplication": "Avaliar qual atitude seria mais útil antes de oferecer ajuda.",
     "leaderTip": "Aceite respostas diferentes quando forem coerentes e respeitosas.",
     "freeEnrichmentTip": "Acrescente cartões com referências bíblicas relacionadas às atitudes escolhidas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-20",
@@ -10789,9 +10896,10 @@
     "practicalApplication": "Agir com honestidade em uma atividade competitiva ou recreativa.",
     "leaderTip": "Utilize bolas de papel grandes, mantenha os movimentos suaves e não incentive provocações.",
     "freeEnrichmentTip": "Organize partidas cooperativas em que duplas precisem desenvolver estratégias compartilhadas.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-21",
@@ -10829,9 +10937,10 @@
     "practicalApplication": "Confirmar se uma orientação importante foi compreendida corretamente.",
     "leaderTip": "Utilize símbolos grandes e permita adaptações para diferentes necessidades de comunicação.",
     "freeEnrichmentTip": "Aplique o princípio de confirmação de informações na organização das próximas atividades da célula.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aplique o espírito de cooperação deste desafio com ferramentas práticas para organizar equipes e preparar novos colaboradores na célula."
   },
   {
     "id": "jd-22",
@@ -11246,9 +11355,10 @@
     "practicalApplication": "No dia seguinte, envie uma mensagem carinhosa a cada convidado agradecendo a presença e se colocando à disposição para orar por ele.",
     "leaderTip": "Combine com os membros da célula na semana anterior para que não fiquem conversando apenas entre si — cada membro pode cuidar de acolher um convidado.",
     "freeEnrichmentTip": "Monte uma lista de oração com os nomes dos amigos convidados sete dias antes do encontro e ore por eles junto com o grupo pelo WhatsApp.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-02",
@@ -11589,9 +11699,10 @@
     "practicalApplication": "Iniciar o pequeno passo registrado durante a atividade.",
     "leaderTip": "Não solicite confissões, relatos traumáticos ou decisões imediatas sobre situações complexas.",
     "freeEnrichmentTip": "Organize uma sequência de reflexões bíblicas sobre graça, esperança e renovação.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com uma jornada organizada de 30 dias de oração, leituras bíblicas e reflexões diárias."
   },
   {
     "id": "esp-07",
@@ -11663,9 +11774,10 @@
     "practicalApplication": "Reservar um momento de convivência e realizar um gesto de consideração acordado pelo casal.",
     "leaderTip": "A atividade não substitui acompanhamento profissional. Não incentive reconciliação ou conversas privadas inseguras em situações de violência ou abuso.",
     "freeEnrichmentTip": "Organize encontros periódicos de casais com temas específicos de comunicação, convivência e responsabilidade compartilhada.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-08",
@@ -11739,9 +11851,10 @@
     "practicalApplication": "Praticar uma atitude relacionada ao valor escolhido pela equipe.",
     "leaderTip": "Respeite a faixa etária dos participantes e evite constrangimentos, comparações ou exposição de experiências íntimas.",
     "freeEnrichmentTip": "Transforme as campanhas desenvolvidas em materiais visuais para uso interno, com autorização dos participantes.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-09",
@@ -11815,9 +11928,10 @@
     "practicalApplication": "Praticar um gesto de bondade adequado à idade, com orientação dos responsáveis quando necessário.",
     "leaderTip": "Mantenha supervisão adequada, respeite as regras de proteção infantil e não utilize materiais pequenos que possam ser engolidos.",
     "freeEnrichmentTip": "Desenvolva novas histórias ilustradas sobre amizade, respeito e cuidado.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-10",
@@ -11891,9 +12005,10 @@
     "practicalApplication": "Colocar em prática as duas ações escolhidas.",
     "leaderTip": "Não idealize um único modelo familiar nem exija aproximação com familiares em situações inseguras.",
     "freeEnrichmentTip": "Organize uma programação periódica com atividades acessíveis a diferentes gerações.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-11",
@@ -11966,9 +12081,10 @@
     "practicalApplication": "Realizar uma atitude concreta de bondade ou disponibilizar-se para conversar com alguém que demonstre interesse na fé cristã.",
     "leaderTip": "Respeite recusas e não estabeleça metas obrigatórias de conversão ou abordagem.",
     "freeEnrichmentTip": "Desenvolva uma sequência de estudos introdutórios para pessoas que desejam conhecer a fé cristã.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-12",
@@ -12195,9 +12311,10 @@
     "practicalApplication": "Expressar gratidão a alguém que contribuiu para sua caminhada durante o ano.",
     "leaderTip": "Não transforme a retrospectiva em cobrança por metas numéricas, frequência ou desempenho espiritual.",
     "freeEnrichmentTip": "Utilize o planejador anual do aplicativo para organizar os aprendizados e as sugestões para o próximo ciclo.",
-    "recommendedProductId": null,
+    "recommendedProductId": "30-dias-oracao-jejum",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com uma jornada organizada de 30 dias de oração, leituras bíblicas e reflexões diárias."
   },
   {
     "id": "esp-15",
@@ -12429,9 +12546,10 @@
     "practicalApplication": "Contribuir com uma atitude que fortaleça a convivência na próxima etapa da célula.",
     "leaderTip": "Não transforme a comemoração em comparação com outras células ou celebração exclusiva de resultados numéricos.",
     "freeEnrichmentTip": "Prepare um registro visual da celebração para guardar como memória da comunidade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Dê continuidade a este encontro especial com orientações práticas para acolher visitantes, preparar colaboradores e organizar o crescimento da célula."
   },
   {
     "id": "esp-18",
@@ -14540,9 +14658,10 @@
     "practicalApplication": "Dedicar atenção a uma amizade importante. Desafio da semana: Realizar um gesto de consideração por um amigo.",
     "leaderTip": "Não pressione pessoas a formarem vínculos específicos.",
     "freeEnrichmentTip": "Organize um momento informal de convivência.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Tenha orientações práticas para preparar novos líderes, distribuir responsabilidades e organizar o crescimento saudável da sua célula."
   },
   {
     "id": "rot-24",
@@ -14629,9 +14748,10 @@
     "practicalApplication": "Refletir sobre uma atitude de reparação em um conflito cotidiano. Desafio da semana: Estudar Colossenses 3:12–13.",
     "leaderTip": "Não pressione vítimas de violência a procurar quem as agrediu.",
     "freeEnrichmentTip": "Desenvolva um estudo sobre graça e responsabilidade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aprofunde o ensino deste roteiro com pregações bíblicas desenvolvidas, ilustrações e aplicações práticas para suas próximas ministrações."
   },
   {
     "id": "rot-25",
@@ -14718,9 +14838,10 @@
     "practicalApplication": "Reconhecer uma contribuição discreta. Desafio da semana: Agradecer a alguém por uma contribuição normalmente pouco reconhecida.",
     "leaderTip": "Não utilize o tema para exigir obediência irrestrita a autoridades religiosas.",
     "freeEnrichmentTip": "Promova uma cultura de reconhecimento dos colaboradores.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Tenha orientações práticas para preparar novos líderes, distribuir responsabilidades e organizar o crescimento saudável da sua célula."
   },
   {
     "id": "rot-26",
@@ -14806,9 +14927,10 @@
     "practicalApplication": "Perguntar se uma pessoa deseja conselho antes de oferecê-lo. Desafio da semana: Dedicar atenção integral a uma conversa.",
     "leaderTip": "Não solicite relatos traumáticos para praticar escuta.",
     "freeEnrichmentTip": "Utilize o princípio durante o acompanhamento voluntário de membros.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Tenha orientações práticas para preparar novos líderes, distribuir responsabilidades e organizar o crescimento saudável da sua célula."
   },
   {
     "id": "rot-27",
@@ -14895,9 +15017,10 @@
     "practicalApplication": "Esclarecer um pequeno mal-entendido, quando seguro e apropriado. Desafio da semana: Utilizar linguagem objetiva diante de uma divergência.",
     "leaderTip": "Não aplique mediação informal em situações de violência ou abuso.",
     "freeEnrichmentTip": "Desenvolva práticas de comunicação respeitosa na equipe de liderança.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Tenha orientações práticas para preparar novos líderes, distribuir responsabilidades e organizar o crescimento saudável da sua célula."
   },
   {
     "id": "rot-28",
@@ -14984,9 +15107,10 @@
     "practicalApplication": "Colaborar com uma responsabilidade doméstica apropriada. Desafio da semana: Realizar um gesto de consideração em casa.",
     "leaderTip": "Não imponha modelos familiares únicos.",
     "freeEnrichmentTip": "Organize uma reunião temática para famílias ou casais.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Tenha orientações práticas para preparar novos líderes, distribuir responsabilidades e organizar o crescimento saudável da sua célula."
   },
   {
     "id": "rot-29",
@@ -15072,9 +15196,10 @@
     "practicalApplication": "Melhorar a comunicação em uma responsabilidade profissional ou acadêmica. Desafio da semana: Praticar um princípio cristão em uma tarefa comum.",
     "leaderTip": "Não associe sucesso profissional à superioridade espiritual.",
     "freeEnrichmentTip": "Desenvolva uma reflexão sobre vocação e responsabilidade.",
-    "recommendedProductId": null,
+    "recommendedProductId": "pregacoes-prontas",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Aprofunde o ensino deste roteiro com pregações bíblicas desenvolvidas, ilustrações e aplicações práticas para suas próximas ministrações."
   },
   {
     "id": "rot-30",
@@ -15160,9 +15285,10 @@
     "practicalApplication": "Oferecer atenção a alguém que costuma receber pouca oportunidade de participação. Desafio da semana: Observar uma prática coletiva que poderia ser mais acolhedora.",
     "leaderTip": "Não utilize participantes reais como exemplos de exclusão.",
     "freeEnrichmentTip": "Revise a comunicação e a acessibilidade das reuniões.",
-    "recommendedProductId": null,
+    "recommendedProductId": "kit-multiplicacao",
     "published": true,
-    "recommendationEnabled": false
+    "recommendationEnabled": true,
+    "recommendedProductContext": "Tenha orientações práticas para preparar novos líderes, distribuir responsabilidades e organizar o crescimento saudável da sua célula."
   },
   {
     "id": "rot-31",
