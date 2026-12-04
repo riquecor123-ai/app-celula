@@ -231,6 +231,26 @@ export function recordRecentWhatsAppMessage(templateId: string): WhatsAppRecentR
   return next;
 }
 
+const UNLOCKED_PRODUCTS_KEY = 'acervo_lider_unlocked_products_v1';
+
+/**
+ * Local visual unlock state for external-delivery products returned from checkout
+ * (e.g., Waipy post-purchase redirect URL `?liberado=<productId>`).
+ * Actual product content delivery remains protected externally on the checkout platform.
+ */
+export function loadLocallyUnlockedProductIds(): string[] {
+  const data = safeReadStorage<string[]>(UNLOCKED_PRODUCTS_KEY, []);
+  if (!Array.isArray(data)) return [];
+  return data.filter((id) => typeof id === 'string' && id.trim().length > 0);
+}
+
+export function saveLocallyUnlockedProductIds(productIds: string[]): string[] {
+  const current = loadLocallyUnlockedProductIds();
+  const merged = Array.from(new Set([...current, ...productIds]));
+  safeWriteStorage(UNLOCKED_PRODUCTS_KEY, merged);
+  return merged;
+}
+
 export function savePlannerPlan(plan: PlannerPlan): PlannerPlan {
   safeWriteStorage(PLANNER_PLAN_KEY, plan);
   return plan;

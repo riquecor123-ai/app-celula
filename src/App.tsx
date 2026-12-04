@@ -9,11 +9,13 @@ import type {
   StoreProduct,
   WhatsAppInviteDraft,
 } from './types/acervo';
-import { getCategoryById, getWhatsAppMessageForSpecial } from './data';
+import { STORE_PRODUCTS, getCategoryById, getWhatsAppMessageForSpecial } from './data';
 import {
   isItemFavorited,
   loadFavorites,
+  loadLocallyUnlockedProductIds,
   loadPlannerPlan,
+  saveLocallyUnlockedProductIds,
   savePlannerPlan,
   toggleFavoriteRecord,
 } from './services/storage';
@@ -61,11 +63,57 @@ type ScreenState =
   | { view: 'store' };
 
 export default function App() {
-  const [planContext] = useState(() => getCurrentPlanContext());
+  const [planContext, setPlanContext] = useState(() => {
+    const base = getCurrentPlanContext();
+    const localUnlocked = loadLocallyUnlockedProductIds();
+    return {
+      ...base,
+      verifiedProductIds: Array.from(new Set([...base.verifiedProductIds, ...localUnlocked])),
+    };
+  });
   const [screen, setScreen] = useState<ScreenState>({ view: 'home' });
   const [favorites, setFavorites] = useState<FavoriteRecord[]>(() => loadFavorites());
   const [plannerPlan, setPlannerPlan] = useState<PlannerPlan>(() => loadPlannerPlan());
   const [selectedProduct, setSelectedProduct] = useState<StoreProduct | null>(null);
+  const [unlockNotice, setUnlockNotice] = useState<string | null>(null);
+
+  // Detect Waipy post-purchase redirect (?liberado=pregacoes-prontas or slug)
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const raw = params.get('liberado');
+    if (!raw) return;
+
+    const tokens = raw
+      .split(',')
+      .map((t) => t.trim().toLowerCase())
+      .filter(Boolean);
+
+    const matchedProducts = STORE_PRODUCTS.filter(
+      (p) => tokens.includes(p.id.toLowerCase()) || tokens.includes(p.slug.toLowerCase())
+    );
+
+    if (matchedProducts.length > 0) {
+      const matchedIds = matchedProducts.map((p) => p.id);
+      const merged = saveLocallyUnlockedProductIds(matchedIds);
+      setPlanContext((prev) => ({
+        ...prev,
+        verifiedProductIds: Array.from(new Set([...prev.verifiedProductIds, ...merged])),
+      }));
+      setUnlockNotice(
+        matchedProducts.length === 1
+          ? `${matchedProducts[0].title} foi marcado como desbloqueado neste dispositivo.`
+          : `${matchedProducts.length} recursos foram marcados como desbloqueados neste dispositivo.`
+      );
+      setScreen({ view: 'store' });
+      setSelectedProduct(matchedProducts[0]);
+    }
+
+    // Clean query param so refreshing does not re-trigger the unlock modal
+    params.delete('liberado');
+    const cleanSearch = params.toString();
+    const nextUrl = `${window.location.pathname}${cleanSearch ? `?${cleanSearch}` : ''}${window.location.hash}`;
+    window.history.replaceState({}, '', nextUrl);
+  }, []);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
@@ -191,6 +239,21 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 pb-20 md:pb-10">
+        {unlockNotice && (
+          <div className="bg-[#DCEFE1] border-b border-[#287A50]/25 px-4 py-3">
+            <div className="max-w-6xl mx-auto flex items-center justify-between gap-3 text-xs sm:text-sm text-[#102D23]">
+              <span className="font-medium">{unlockNotice}</span>
+              <button
+                type="button"
+                onClick={() => setUnlockNotice(null)}
+                className="font-display font-bold text-[#287A50] hover:underline whitespace-nowrap shrink-0"
+              >
+                Fechar
+              </button>
+            </div>
+          </div>
+        )}
+
         {screen.view === 'home' && (
           <HomeView
             onSelectCategory={(category) => setScreen({ view: 'category', category })}

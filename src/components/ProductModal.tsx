@@ -97,14 +97,31 @@ export function ProductModal({ product, planContext, onClose }: ProductModalProp
           </div>
 
           {owned ? (
-            <div className="rounded-xl bg-[#DCEFE1] border border-[#287A50]/30 p-4 space-y-1.5">
-              <div className="flex items-center gap-2 text-sm font-display font-bold text-[#102D23]">
-                <CheckCircle2 className="w-4 h-4 text-[#287A50] shrink-0" />
-                <span>Recurso disponível</span>
+            <div className="rounded-xl bg-[#DCEFE1] border border-[#287A50]/30 p-4 space-y-3">
+              <div className="space-y-1">
+                <div className="flex items-center gap-2 text-sm font-display font-bold text-[#102D23]">
+                  <CheckCircle2 className="w-4 h-4 text-[#287A50] shrink-0" />
+                  <span>Recurso disponível</span>
+                </div>
+                <p className="text-xs sm:text-sm text-[#17251E]/85 leading-relaxed">
+                  Este recurso foi marcado como desbloqueado neste dispositivo.
+                </p>
               </div>
-              <p className="text-xs sm:text-sm text-[#17251E]/85 leading-relaxed">
-                Este recurso já está liberado na sua conta.
-              </p>
+              {product.deliveryUrl && product.deliveryUrl.trim().length > 0 ? (
+                <a
+                  href={product.deliveryUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full min-h-[46px] px-5 py-2.5 rounded-xl bg-[#287A50] hover:bg-[#216642] text-white font-display font-semibold text-sm flex items-center justify-center gap-2 transition-colors"
+                >
+                  <span>Acessar recurso</span>
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              ) : (
+                <p className="text-xs text-[#52635A]">
+                  Acesse seu material diretamente pelo e-mail de confirmação enviado pela Waipy.
+                </p>
+              )}
             </div>
           ) : checkoutReady ? (
             <a

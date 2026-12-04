@@ -148,6 +148,7 @@ export interface StoreProduct {
   active: boolean;
   status: 'draft' | 'published' | 'archived';
   checkoutUrl: string;
+  deliveryUrl?: string;
   coverImage: string;
   coverAccent: string;
   coverBadgeLabel: string;
